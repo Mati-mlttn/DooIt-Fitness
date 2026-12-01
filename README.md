@@ -94,7 +94,7 @@ To learn more about the privacy policy, please click the link.
 ### Security
 
 Please do **not** open a public issue for security problems. Report them
-privately to **matiusalcainoc@protonmail.com** with a description, impact and
+privately to **matiusalcaino.dev@gmail.com** with a description, impact and
 reproduction steps. Allow reasonable time for a fix before public disclosure.
 
 ### License
