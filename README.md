@@ -13,6 +13,11 @@ The main goal is to offer a free, subscription-free, and offline option so that 
 
 </div>
 
+> **Source-available, not open source.** The source code is published for
+> transparency and noncommercial use under the PolyForm Strict License 1.0.0.
+> Commercial use, redistribution and modification are not permitted. See
+> [License](#license).
+
 ### Screenshots
 
 <br>
@@ -50,10 +55,16 @@ The main goal is to offer a free, subscription-free, and offline option so that 
 - Customized workouts
 - Track reps, sets, and time
 - Workout charts and statistics
-- Workout history
+- Workout history and monthly summaries
 - Share completed routines
 - Achievements and medals for completing workouts
 - Set reminders or notifications for routines
+- Body weight tracking, BMI and progress goals
+- Metric and imperial units
+- English and Spanish
+- Light and dark themes
+- Backup and restore of routines, history and body weight
+- Offline-first: user data stays on the device
 
 ### Download
 
@@ -61,17 +72,59 @@ Get the latest APK from the Releases section.
 
 [![Download APK](https://img.shields.io/badge/Download-APK-3DDC84?style=flat&logo=android&logoColor=white)](https://github.com/Mati-mlttn/DooIt-Fitness/releases/latest)
 
+### Tech stack
+
+- [Expo](https://expo.dev/) SDK 52 and React Native
+- [Expo Router](https://docs.expo.dev/router/introduction/) with typed routes
+- TypeScript
+- React Native Reanimated, Gesture Handler and Gorhom Bottom Sheet
+- i18next / react-i18next
+- AsyncStorage, expo-notifications, expo-av and expo-file-system
+- Jest with jest-expo
+
 ### Privacy Policy
 
-To learn more about our privacy policy, please click the link.
+doit stores routines, workout history and body measurements locally on the
+device. It does not require an account and does not sell or share personal data.
+
+To learn more about the privacy policy, please click the link.
 
 [![Privacy Policy](https://img.shields.io/badge/Privacy%20Policy-Notion-black?logo=notion)](https://app.notion.com/p/Privacy-Policy-Doo-It-2ae0fe38e5c78041abd7f3269a35583f?source=copy_link)
 
-## License
+### Security
 
-This project is proprietary software.
+Please do **not** open a public issue for security problems. Report them
+privately to **matiusalcainoc@protonmail.com** with a description, impact and
+reproduction steps. Allow reasonable time for a fix before public disclosure.
 
-All rights reserved.
+### License
+
+This project is **source-available**, not open source.
+
+It is licensed under the **PolyForm Strict License 1.0.0**:
+
+- You may use the software for noncommercial purposes.
+- You may **not** distribute it, modify it, or build new works from it.
+- Commercial use requires a separate license from the copyright holder.
+
+Full text: <https://polyformproject.org/licenses/strict/1.0.0>
+
+### Trademark
+
+The doit name, logo, icons and branding are not covered by the software
+license. Do not use them to promote a product or service, imply endorsement, or
+register a confusingly similar mark.
+
+### Third-party notices
+
+Third-party packages, fonts, icons and assets keep their own licenses. Nothing
+in this repository relicenses them. The authoritative dependency list is in the
+source repository's `package.json` and `package-lock.json`.
+
+### Contributing
+
+This project does not accept external contributions. The repository is a
+read-only snapshot; development happens privately.
 
 <div align="center">
 <img src="docs/assets/screen-features.png" />
