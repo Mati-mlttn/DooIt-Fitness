@@ -573,15 +573,7 @@
       "caloriesBurned": "Calories Burned"
     },
     "calendar": {
-      "weekDays": [
-        "M",
-        "T",
-        "W",
-        "T",
-        "F",
-        "S",
-        "S"
-      ]
+      "weekDays": ["M", "T", "W", "T", "F", "S", "S"]
     },
     "musclesOthers": "others",
     "muscleNote": "(*) Percentages indicate change from previous month: + increase, - decrease",

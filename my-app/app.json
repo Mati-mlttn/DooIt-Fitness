@@ -8,13 +8,8 @@
     "scheme": "dooit",
     "userInterfaceStyle": "automatic",
     "android": {
-      "permissions": [
-        "INTERNET"
-      ],
-      "blockedPermissions": [
-        "RECORD_AUDIO",
-        "ACTIVITY_RECOGNITION"
-      ],
+      "permissions": ["INTERNET"],
+      "blockedPermissions": ["RECORD_AUDIO", "ACTIVITY_RECOGNITION"],
       "userInterfaceStyle": "automatic",
       "package": "com.example.dooit",
       "adaptiveIcon": {
@@ -49,9 +44,7 @@
         {
           "icon": "./assets/icons/notification-icon.png",
           "color": "#ffffff",
-          "sounds": [
-            "./assets/sounds/reminder_chime.wav"
-          ]
+          "sounds": ["./assets/sounds/reminder_chime.wav"]
         }
       ],
       "expo-font",
