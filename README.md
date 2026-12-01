@@ -82,6 +82,35 @@ Get the latest APK from the Releases section.
 - AsyncStorage, expo-notifications, expo-av and expo-file-system
 - Jest with jest-expo
 
+### Source code
+
+The app lives in [`my-app/`](my-app). To run it locally:
+
+```bash
+cd my-app
+npm install
+npx expo start
+```
+
+Quality checks (from `my-app/`):
+
+```bash
+npm run lint
+npm run typecheck
+npm run test:ci
+npm run format:check
+```
+
+This public snapshot uses placeholder store identifiers and a placeholder
+exercise-media host. Review `my-app/app.json` and
+`my-app/services/descarga.tsx` before building a release.
+
+Repository layout:
+
+- `my-app/` — Expo application
+- `docs/assets/` — screenshots used in this README
+- `qa/` — test plans, checklists and bug reports
+
 ### Privacy Policy
 
 doit stores routines, workout history and body measurements locally on the
