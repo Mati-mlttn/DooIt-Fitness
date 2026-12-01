@@ -1,0 +1,955 @@
+{
+  "medals": {
+    "title": "Achievements",
+    "description": "Complete workouts",
+    "subtitle": "Badges",
+    "categories": {
+      "minutes": {
+        "name": "Training Time",
+        "description": "Total minutes spent training"
+      },
+      "months": {
+        "name": "Consistency",
+        "description": "Months using the app"
+      },
+      "muscles": {
+        "name": "Muscle Explorer",
+        "description": "Different muscle groups trained"
+      },
+      "routines": {
+        "name": "Routine Master",
+        "description": "Total routines completed"
+      },
+      "sets": {
+        "name": "Volume King",
+        "description": "Total sets completed"
+      }
+    },
+    "minutes": {
+      "beginner": {
+        "name": "First Steps",
+        "description": "Complete 1000 minutes of training"
+      },
+      "dedicated": {
+        "name": "Dedicated",
+        "description": "Complete 10000 minutes of training"
+      },
+      "committed": {
+        "name": "Committed",
+        "description": "Complete 100000 minutes of training"
+      }
+    },
+    "months": {
+      "starter": {
+        "name": "First Months",
+        "description": "Use the app for 3 months"
+      },
+      "consistent": {
+        "name": "Consistent",
+        "description": "Use the app for 6 months"
+      },
+      "persistent": {
+        "name": "Persistent",
+        "description": "Use the app for 1 year"
+      }
+    },
+    "muscles": {
+      "explorer": {
+        "name": "Explorer",
+        "description": "Train 4 different muscle groups"
+      },
+      "diverse": {
+        "name": "Diverse",
+        "description": "Train 8 different muscle groups"
+      },
+      "balanced": {
+        "name": "Balanced",
+        "description": "Train 16 different muscle groups"
+      }
+    },
+    "routines": {
+      "beginner": {
+        "name": "Beginner",
+        "description": "Complete 20 routines"
+      },
+      "active": {
+        "name": "Active",
+        "description": "Complete 100 routines"
+      },
+      "dedicated": {
+        "name": "Dedicated",
+        "description": "Complete 700 routines"
+      }
+    },
+    "sets": {
+      "starter": {
+        "name": "Starter",
+        "description": "Complete 1000 sets"
+      },
+      "strong": {
+        "name": "Strong",
+        "description": "Complete 2500 sets"
+      },
+      "powerful": {
+        "name": "Powerful",
+        "description": "Complete 5000 sets"
+      }
+    },
+    "unlocked": "Unlocked",
+    "locked": "Locked",
+    "progress": "Progress: "
+  },
+  "onboarding": {
+    "subtitle": "Your personal fitness companion for tracking workouts and building healthy habits.",
+    "formTitle": "Tell us about yourself",
+    "formSubtitle": "This information will help us personalize your experience",
+    "feature1Title": "Create and personalize your workouts",
+    "feature2Title": "Complete workouts and earn medals",
+    "feature3Title": "Track and follow your workouts",
+    "language": "Language",
+    "measureSystem": "Measurement system",
+    "name": "Name",
+    "namePlaceholder": "Your Name",
+    "age": "Age",
+    "weight": "Weight",
+    "height": "Height",
+    "currentGoal": "Current goal",
+    "mode1": "Bulk",
+    "mode2": "Cut",
+    "mode3": "Balance",
+    "buttons": {
+      "start": "Get Started",
+      "back": "Back",
+      "complete": "Let's Go",
+      "next": "Next"
+    },
+    "metricSystem": "Metric",
+    "imperialSystem": "Imperial",
+    "errors": {
+      "nameRequired": "Name is required",
+      "nameTooLong": "Maximum 15 characters",
+      "onlyLetters": "Only letters are allowed",
+      "ageRequired": "Age is required",
+      "ageRange": "Must be between 14 and 80 years",
+      "weightRequired": "Weight is required",
+      "weightRangeKG": "Weight must be between 30 and 130 kg",
+      "weightRangeLBS": "Weight must be between 66 and 286 lbs",
+      "heightRequired": "Height is required",
+      "heightRangeCM": "Height must be between 140 and 220 cm",
+      "heightRangeINCH": "Height must be between 55 and 87 inches",
+      "onlyNumbers": "Only numbers are allowed",
+      "validationTitle": "Validation Error",
+      "validationMessage": "Please correct the errors in the form"
+    }
+  },
+  "index": {
+    "loading": "Loading data...",
+    "routinesToday": "Today's Routines",
+    "daysStreak": "{{count}} day streak",
+    "noStreak": "No streak",
+    "total": "Total",
+    "routines": "routines"
+  },
+  "months": {
+    "january": "January",
+    "february": "February",
+    "march": "March",
+    "april": "April",
+    "may": "May",
+    "june": "June",
+    "july": "July",
+    "august": "August",
+    "september": "September",
+    "october": "October",
+    "november": "November",
+    "december": "December"
+  },
+  "days": {
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday"
+  },
+  "stackedCards": {
+    "quotes": {
+      "1": {
+        "title": "80% of success is showing consistency",
+        "subtitle": "Consistency beats talent when talent isn't consistent"
+      },
+      "2": {
+        "title": "Did you know exercise improves memory?",
+        "subtitle": "30 minutes of physical activity boosts neurogenesis"
+      },
+      "3": {
+        "title": "Champions are made when no one is watching",
+        "subtitle": "The real work happens in the gym's darkness"
+      },
+      "4": {
+        "title": "Protein: Your ally for recovery",
+        "subtitle": "Consume 0.8-1.2g per kg of body weight daily"
+      },
+      "5": {
+        "title": "The pain you feel today will be the strength you feel tomorrow",
+        "subtitle": "Every rep brings you closer to your best version"
+      },
+      "6": {
+        "title": "Rest is part of training",
+        "subtitle": "Your muscles grow during sleep, not at the gym"
+      }
+    },
+    "categories": {
+      "mindset": "Mindset",
+      "science": "Science",
+      "inspiration": "Inspiration",
+      "nutrition": "Nutrition",
+      "motivation": "Motivation",
+      "recovery": "Recovery"
+    },
+    "types": {
+      "motivational": "Motivational",
+      "educational": "Educational"
+    },
+    "selectSourceTitle": "Select a source",
+    "selectSourceMessage": "Choose the source you want to read:",
+    "readMore": "Next"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "error": "Error"
+  },
+  "weightCard": {
+    "label": "Weight",
+    "messagePart1": "Good job! You're on the right track.",
+    "messagePart2Start": "You only have ",
+    "messagePart2End": " left to reach your goal."
+  },
+  "muscleScreen": {
+    "title": "Muscles",
+    "exerciseCountLabel": "exercises available",
+    "growthDifficulty": {
+      "hard": "Hard Growth",
+      "moderate": "Moderate Growth",
+      "easy": "Easy Growth",
+      "unknown": "Unknown"
+    },
+    "growthZoneStatus": {
+      "growth": "Growth zone",
+      "focus": "Focus zone",
+      "unknown": "Unknown"
+    },
+    "muscleNames": {
+      "abdominals": "Abdominals",
+      "adductors": "Adductors",
+      "shoulders": "Shoulders",
+      "biceps": "Biceps",
+      "calves": "Calves",
+      "chest": "Chest",
+      "forearms": "Forearms",
+      "glutes": "Glutes",
+      "hamstrings": "Hamstrings",
+      "lats": "Lats",
+      "lower back": "Lower Back",
+      "middle back": "Middle Back",
+      "neck": "Neck",
+      "quadriceps": "Quadriceps",
+      "traps": "Traps",
+      "triceps": "Triceps"
+    }
+  },
+  "exerciseDetails": {
+    "difficultyLabel": "Difficulty",
+    "equipmentLabel": "Equipment",
+    "searchPlaceholder": "Search exercises...",
+    "noResultsFound": "No exercises found",
+    "noExercisesAvailable": "No exercises available",
+    "all": "All",
+    "difficultyLevels": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "expert": "Expert"
+    },
+    "back": "Back",
+    "exercises": "Exercises"
+  },
+  "muscleInfo": {
+    "information": "Information",
+    "muscleGroup": "Muscle group",
+    "functions": "Functions",
+    "importance": "Importance",
+    "idealFrequency": "Ideal frequency",
+    "injuryPrevention": "Injury prevention",
+    "stretch": "Stretch",
+    "recovery": "Rest",
+    "hydration": "Hydration",
+    "info": "Info"
+  },
+  "routinesScreen": {
+    "title": "Workouts",
+    "createRoutineButton": "Workout",
+    "emptyStateCreateButton": "Create routine",
+    "helpButtonLabel": "Help",
+    "buttonTitleEndurance": "Cardio",
+    "buttonTitleStrength": "Strength",
+    "buttonSubtitleEndurance": "Create routines focused on exercises such as stationary bikes, treadmills, or elliptical trainers to improve your physical condition.",
+    "buttonSubtitleStrength": "Create routines focused on strength training and weight lifting to increase your muscle mass and strength."
+  },
+  "EmptyRoutinesState": {
+    "subtitle": "It seems you haven't created any workout routine yet"
+  },
+  "RoutineDetailBottomSheet": {
+    "reminderMessage": "Remember to stay properly hydrated during your workout.",
+    "startButton": "Start",
+    "resumeButton": "Resume",
+    "pauseButton": "Pause",
+    "endButton": "Finish",
+    "modalClose": "Close",
+    "setLabel": "Set",
+    "repsLabel": " reps",
+    "weightLabel": "Optional weight",
+    "completedButton": "Completed",
+    "toastMessage": "Workout completed",
+    "toastActivity": "Well done, keep it up",
+    "restTitle": "Rest"
+  },
+  "CreateRoutineForm": {
+    "headerTitle": "New Workout",
+    "headerSubtitle": "Pick a name and the exercises you want",
+    "step1Title": "Step 1",
+    "step1Description": "Give your workout a name",
+    "step2Title": "Step 2",
+    "step2Description": "Add exercises to your workout",
+    "routineNameLabel": "Workout Name",
+    "routineNamePlaceholder": "e.g. Chest Workout",
+    "searchExercisesLabel": "Search exercises",
+    "orSeparator": "or",
+    "customExerciseLabel": "Create custom exercise",
+    "customExercisePlaceholder": "Exercise name...",
+    "primaryMuscleLabel": "Primary Muscle",
+    "selectPrimaryMusclePlaceholder": "Select primary muscle",
+    "selectPrimaryMuscleTitle": "Select Primary Muscle",
+    "createExerciseButton": "Create Exercise",
+    "maxExercisesReached": "Maximum number of exercises reached",
+    "exercisesLabel": "Exercises",
+    "nextButton": "Next",
+    "backButton": "Back",
+    "createRoutineButton": "Create Workout",
+    "toastMessage": "Workout created",
+    "toastActivity": "Ready to start"
+  },
+  "CreateCardio": {
+    "headerTitle": "New Workout",
+    "headerSubtitle": "Pick a name and your cardio exercises",
+    "createRoutineButton": "Create Workout",
+    "routineNameLabel": "Workout name",
+    "routineNamePlaceholder": "e.g. Morning cardio",
+    "selectRoutineLabel": "Select exercises",
+    "selectRoutinePlaceholder": "Tap to view exercises",
+    "selectedExercises": "selected",
+    "exercisesListTitle": "Exercises",
+    "exerciseDuration": "Duration",
+    "exerciseKcal": "Kcal:",
+    "intensity": "Intensity",
+    "intensityLow": "Low",
+    "intensityMedium": "Medium",
+    "intensityHigh": "High",
+    "alertTitle": "Pro Required",
+    "alertAccept": "Accept",
+    "alertMessagge": "is an exclusive feature of Pro",
+    "alertMessagge2": "You have reached the limit of free routines. Upgrade to Pro to create unlimited routines.",
+    "alertFeatureGraphs": "Progress Charts",
+    "alertFeatureNotification": "Reminders and notifications",
+    "alertFeatureMedals": "Medals and achievements",
+    "errors": {
+      "requiredFields": "Please complete all required fields",
+      "noExercises": "Please add at least one exercise with a valid duration",
+      "createFailed": "There was an error creating the cardio workout"
+    }
+  },
+  "CardioDetail": {
+    "startButton": "Start",
+    "completeButton": "Finish",
+    "endButton": "Cancel",
+    "instructionTitle": "Instructions",
+    "remainingTime": "Remaining time",
+    "exercices": "Exercises",
+    "objetiveMuscles": "Target muscles",
+    "equipment": "Equipment",
+    "workoutDone": "Workout Completed!",
+    "exerciseDone": "Exercise Completed!",
+    "nextExercise": "Next",
+    "intensity": "Intensity",
+    "duration": "Duration",
+    "calories": "Calories"
+  },
+  "RoutineCard": {
+    "tagStrength": "Strength",
+    "tagCardio": "Cardio"
+  },
+  "ExerciseSearchBar": {
+    "placeholder": "Type and select from the list...",
+    "noResultsTitle": "No exercises found",
+    "noResultsSubtitle": "Try another search"
+  },
+  "ExerciseItem": {
+    "addSetButton": "Add set",
+    "maxSetsReached": "Maximum {{max}} sets",
+    "restTimeLabel": "Rest time",
+    "minutesUnit": "min"
+  },
+  "WorkoutHistoryScreen": {
+    "title": "History",
+    "todayButton": "Today",
+    "exerciseCountSingle": "exercise",
+    "exerciseCountPlural": "exercises",
+    "exerciseCount_one": "{{count}} exercise",
+    "exerciseCount_other": "{{count}} exercises",
+    "setCount_one": "{{count}} set",
+    "setCount_other": "{{count}} sets",
+    "activityCount_one": "{{count}} activity",
+    "activityCount_other": "{{count}} activities",
+    "strengthLabel": "Strength",
+    "cardioLabel": "Cardio",
+    "totalLabel": "Total",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "noWorkoutsTitle": "No workouts",
+    "noWorkoutsSubtitle": "for this day",
+    "durationMinutes": "{{minutes}} min",
+    "durationHoursMinutes": "{{hours}} h {{minutes}} m",
+    "durationHours": "{{hours}} h",
+    "monthFormat": "MMMM yyyy",
+    "morning": "Morning",
+    "afternoon": "Afternoon",
+    "evening": "Evening",
+    "shareButton": "Share",
+    "closeButton": "Close"
+  },
+  "ShareWorkoutScreen": {
+    "collectionsButton": "Collections",
+    "collectionsTitle": "Choose a collection",
+    "designCount_one": "{{count}} design",
+    "designCount_other": "{{count}} designs",
+    "collections": {
+      "original": "Original"
+    },
+    "infoTitleMessage": "Recommendation",
+    "infoMessage": "We recommend downloading or saving the image to your device and then sharing it to maintain the highest quality.",
+    "title": "Share"
+  },
+  "ProfileScreen": {
+    "title": "Profile",
+    "settingButton": "Settings",
+    "modeVolumen": "Currently in Bulk",
+    "modeDefinicion": "Currently in Cut",
+    "modeBalance": "Currently in Balance",
+    "occupationPlaceholder": "Occupation",
+    "namePlaceholder": "Your Name",
+    "statusAvailable": "Available for training",
+    "buttonResume": "Achievements",
+    "buttonFood": "My plan",
+    "comingSoonTitle": "Coming Soon",
+    "comingSoonMessage": "This feature will be available soon",
+    "comingSoonClose": "Close",
+    "infoAge": "Age",
+    "infoHeight": "Height",
+    "infoWeight": "Weight",
+    "infoTargetWeight": "Goal",
+    "yearsSuffix": "years",
+    "heightUnit": "cm",
+    "weightUnit": "Kg",
+    "noValue": "N/A"
+  },
+  "WeightTracking": {
+    "title": "Weight tracking",
+    "subtitle": "Track your progress",
+    "cardTitle": "Weight progress",
+    "currentWeight": "Current weight",
+    "firstMeasurement": "Your first weigh-in",
+    "periodChange": "Change {{value}} {{unit}}",
+    "goal": "Goal",
+    "noGoal": "No goal set",
+    "remaining": "{{value}} {{unit}} remaining",
+    "remainingLabel": "Distance to goal",
+    "goalProgress": "Progress",
+    "today": "Today",
+    "range7Days": "7D",
+    "range30Days": "30D",
+    "range3Months": "3M",
+    "rangeAll": "All",
+    "newMeasurement": "New weigh-in",
+    "newMeasurementHint": "Today's weigh-in will update your profile",
+    "save": "Save",
+    "history": "History",
+    "measurementCount_one": "{{count}} entry",
+    "measurementCount_other": "{{count}} entries",
+    "invalidWeight": "Enter a valid weight",
+    "loadError": "We couldn't load your weigh-ins",
+    "saveError": "We couldn't save your weigh-in"
+  },
+  "AgeSelector": {
+    "title": "Select Age",
+    "subtitle": "Set your current age",
+    "summaryTitle": "Personal information",
+    "summaryDescription": "Your age helps personalize your experience in the application.",
+    "valueTitle": "Age",
+    "rangeLabel": "Available range",
+    "updateButton": "Update",
+    "cancelButton": "Cancel",
+    "unit": "Years"
+  },
+  "HeightSelector": {
+    "title": "Select Height",
+    "subtitle": "Set your current height",
+    "rangeLabel": "Available range",
+    "updateButton": "Update",
+    "cancelButton": "Cancel",
+    "unit": "cm"
+  },
+  "WeightSelector": {
+    "title": "Select Weight",
+    "subtitle": "Set your current weight",
+    "rangeLabel": "Available range",
+    "updateButton": "Update",
+    "cancelButton": "Cancel",
+    "unit": "kg"
+  },
+  "CustomWeightObjective": {
+    "headerTitle": "Desired Goal",
+    "headerSubtitle": "Desired Goal",
+    "subtitle": "Set the weight you want to reach.",
+    "rangeLabel": "Available range",
+    "unitSymbol": "kg",
+    "buttonUpdate": "Update",
+    "buttonCancel": "Cancel"
+  },
+  "BMIVisualSection": {
+    "title": "BMI",
+    "note": "This should be considered as an approximate guide, as it may not correspond to the same degree of fatness in different individuals.",
+    "categories": {
+      "underweight": "Underweight",
+      "normal": "Normal",
+      "overweight": "Overweight",
+      "obesity1": "Obesity",
+      "obesity2": "Severe obesity"
+    }
+  },
+  "DatePickerBottom": {
+    "title": "Select date",
+    "subtitle": "Choose the month and year you want to view",
+    "selectedPeriod": "Selected period"
+  },
+  "ResumeDetail": {
+    "headerTitle": "Report",
+    "reminderText": "This monthly summary shows how you've progressed in your routines, the consistency and effort you've put into each session.",
+    "sections": {
+      "stats": "Monthly Statistics",
+      "muscles": "Most Worked Muscles",
+      "activity": "Annual Activity"
+    },
+    "heatmap": {
+      "less": "Less",
+      "more": "More"
+    },
+    "selectDate": "Select date",
+    "month": "Month",
+    "year": "Year",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "statsLabels": {
+      "routines": "Routines",
+      "exercises": "Exercises",
+      "reps": "Reps",
+      "sets": "Sets",
+      "totalTime": "Total"
+    },
+    "cards": {
+      "bestDay": "Best Day",
+      "days": "Days",
+      "completed": "Completed",
+      "routines": "Routines",
+      "caloriesBurned": "Calories Burned"
+    },
+    "calendar": {
+      "weekDays": [
+        "M",
+        "T",
+        "W",
+        "T",
+        "F",
+        "S",
+        "S"
+      ]
+    },
+    "musclesOthers": "others",
+    "muscleNote": "(*) Percentages indicate change from previous month: + increase, - decrease",
+    "thisMonth": "This month",
+    "monthPicker": {
+      "title": "Select Month",
+      "cancel": "Cancel",
+      "confirm": "Confirm"
+    },
+    "placeholders": {
+      "noData": "No data",
+      "noWorkouts": "Exercises"
+    },
+    "units": {
+      "hours": "h",
+      "minutes": "m",
+      "calories": "Kcal"
+    }
+  },
+  "SettingsModal": {
+    "headerTitle": "Settings",
+    "headerSubtitle": "Customize the app and manage your data.",
+    "notes": "Release Notes",
+    "creditsTitle": "Credits & Acknowledgements",
+    "sections": {
+      "language": "Language",
+      "data": "Data & Privacy",
+      "app": "Preferences",
+      "about": "About"
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "Learn how we protect and manage your data."
+    },
+    "creditsSummary": {
+      "title": "Credits",
+      "description": "Resources and technologies used in the application."
+    },
+    "version": {
+      "versionLabel": "Version {{version}}",
+      "buildLabel": "Build {{build}}"
+    },
+    "profilePhoto": {
+      "title": "Edit info",
+      "description": "Change your photo and name",
+      "sheetTitle": "Edit info",
+      "sheetSubtitle": "Update your photo and name",
+      "nameLabel": "Name",
+      "save": "Save",
+      "remove": "Remove photo",
+      "cancel": "Cancel",
+      "removeTitle": "Remove photo",
+      "removeMessage": "The photo will be removed and the profile icon will be shown again.",
+      "errorTitle": "Could not update the photo",
+      "errorMessage": "Please try again."
+    },
+    "settings": {
+      "changeLanguage": {
+        "title": "Language",
+        "subtitle": "Choose the language",
+        "description": "{currentLanguage}"
+      },
+      "changeMetric": {
+        "title": "Measurement System",
+        "subtitle": "Choose how weight and height are displayed",
+        "description": "{currentMetric}",
+        "metric": "Metric (kg, cm)",
+        "imperial": "Imperial (lbs, inches)"
+      },
+      "appearance": {
+        "title": "Appearance",
+        "subtitle": "Choose how the app looks",
+        "light": "Light",
+        "dark": "Dark",
+        "system": "System",
+        "lightDescription": "Light background and dark text",
+        "darkDescription": "Dark background and light text",
+        "systemDescription": "Follows the device theme"
+      },
+      "rateApp": {
+        "title": "Rate the app",
+        "description": "Give us your feedback"
+      },
+      "upgrade": {
+        "title": "Upgrade to Pro",
+        "description": ""
+      },
+      "deleteData": {
+        "title": "Delete data",
+        "description": "Erase data all your data"
+      },
+      "about": {
+        "title": "About",
+        "description": "Version 1.0.0"
+      }
+    },
+    "languageOptions": {
+      "spanish": "Español",
+      "english": "English"
+    },
+    "deleteAlert": {
+      "title": "Delete data",
+      "message": "Are you sure you want to delete all your data? This action cannot be undone.",
+      "cancel": "Cancel",
+      "delete": "Delete"
+    },
+    "deleteModal": {
+      "title": "Delete All Data",
+      "description": "This action will permanently delete:",
+      "items": {
+        "routines": "All your routines",
+        "history": "Exercise history and progress",
+        "notifications": "Notification settings",
+        "preferences": "App preferences and settings"
+      },
+      "warning": "This action cannot be undone. Are you sure you want to continue?",
+      "buttons": {
+        "cancel": "Cancel",
+        "delete": "Delete All"
+      }
+    },
+    "exportSuccess": {
+      "title": "Data Erased",
+      "message": "Your data has been exported successfully"
+    },
+    "backup": {
+      "title": "Backup",
+      "subtitle": "Save your data to a file or restore a previous backup",
+      "localOnly": "The backup is created on your device and is not sent to any server.",
+      "categories": {
+        "strengthRoutines": {
+          "title": "Strength routines",
+          "description": "Exercises, sets, repetitions, and rest times."
+        },
+        "cardioRoutines": {
+          "title": "Cardio routines",
+          "description": "Configured activities, duration, and intensity."
+        },
+        "workoutHistory": {
+          "title": "Workout history",
+          "description": "Completed strength and cardio sessions."
+        },
+        "bodyWeight": {
+          "title": "Body weight tracking",
+          "description": "Current weight, target, and measurement history."
+        }
+      },
+      "export": {
+        "title": "Export data",
+        "description": "Create a JSON file that you can save or share.",
+        "selectDescription": "Select everything you want to include in this backup.",
+        "successTitle": "Backup created",
+        "successMessage": "The file was created successfully and is ready to be saved."
+      },
+      "import": {
+        "title": "Import data",
+        "description": "Select a backup created by doit",
+        "reviewDescription": "Review the file and choose which data you want to restore.",
+        "validFile": "Valid backup",
+        "selectTitle": "Content to import",
+        "modeTitle": "Import method",
+        "itemCount": "{{count}} items",
+        "modeDescription": {
+          "merge": "Keep your current data and add only items that are not already present.",
+          "replace": "Replace only the selected categories. All other data will remain unchanged."
+        },
+        "confirm": {
+          "merge": {
+            "title": "Merge data",
+            "message": "New data from this backup will be added while your current data is preserved."
+          },
+          "replace": {
+            "title": "Replace data",
+            "message": "Current data in the selected categories will be replaced. This action cannot be undone."
+          }
+        },
+        "successTitle": "Import complete",
+        "successMessage": "The selected data was restored successfully."
+      },
+      "modes": {
+        "merge": "Merge",
+        "replace": "Replace"
+      },
+      "actions": {
+        "export": "Export backup",
+        "import": "Import selection",
+        "cancel": "Cancel",
+        "done": "Done"
+      },
+      "errors": {
+        "title": "Could not complete the action",
+        "invalid-file": "This file is not a valid doit backup.",
+        "unsupported-version": "This backup version is not supported by the app yet.",
+        "file-too-large": "The selected file is too large.",
+        "sharing-unavailable": "Files cannot be shared on this device.",
+        "no-selection": "Select at least one category.",
+        "generic": "An unexpected error occurred. Please try again."
+      }
+    },
+    "buttons": {
+      "save": "Save"
+    },
+    "appInfo": {
+      "title": "Made with love",
+      "subtitle": "Created with passion to help you reach your fitness goals."
+    },
+    "credits": {
+      "exercisesData": "Exercise data provided by:",
+      "modal": {
+        "title": "Credits",
+        "subtitle": "Technologies and resources that make doit possible",
+        "resourcesTitle": "Resources used",
+        "exerciseDatabase": {
+          "title": "Exercise Database",
+          "description": "Exercise data provided by yuhonas/free-exercise-db"
+        },
+        "expoIcons": {
+          "title": "Expo Icons",
+          "description": "Beautiful icons provided by @expo/vector-icons"
+        },
+        "developmentFramework": {
+          "title": "Development Framework",
+          "description": "Built with Expo and React Native"
+        },
+        "cardioIcons": {
+          "title": "Cardio Icons",
+          "description": "Beautiful icons designed by Leremy from Flaticon"
+        },
+        "iconsax": {
+          "title": "Iconsax",
+          "description": "Beautiful icons provided by Iconsax React"
+        }
+      }
+    }
+  },
+  "RoutineHelp": {
+    "eyebrow": "QUICK GUIDE",
+    "title": "How to create a workout",
+    "tipsTitle": "Build your workout in three simple steps.",
+    "step": "STEP {{number}}",
+    "progress": {
+      "name": "Name",
+      "exercises": "Exercises",
+      "customize": "Settings"
+    },
+    "cards": {
+      "name": {
+        "title": "Give it a name",
+        "description": "Choose a name that makes the workout easy to recognize."
+      },
+      "addExercises": {
+        "title": "Add exercises",
+        "description": "Search for and select the exercises you want in your workout."
+      },
+      "customize": {
+        "title": "Customize each exercise",
+        "description": "Set sets and reps for strength, or time and intensity for cardio."
+      }
+    },
+    "actionHint": "Start by choosing Strength or Cardio.",
+    "createButton": "Create a workout"
+  },
+  "TabNavigator": {
+    "home": "Report",
+    "muscles": "Muscles",
+    "routines": "Workouts",
+    "history": "History",
+    "profile": "Profile",
+    "cardio": "Cardio"
+  },
+  "NotificationModal": {
+    "title": "Routine Reminder",
+    "summaryTitle": "Weekly reminder",
+    "selectDaysTitle": "Select days and time to receive notifications",
+    "scheduleTitle": "Schedule",
+    "detailsTitle": "Details",
+    "timeLabel": "Time",
+    "daysLabel": "Days of the week",
+    "selectedDays": "{{count}} of 7",
+    "notConfigured": "Not configured",
+    "timeZoneLabel": "Time zone",
+    "repeatLabel": "Repeat",
+    "selectTimeTitle": "Notification time",
+    "editTime": "Edit",
+    "daysOfWeek": {
+      "monday": "M",
+      "tuesday": "T",
+      "wednesday": "W",
+      "thursday": "T",
+      "friday": "F",
+      "saturday": "S",
+      "sunday": "S"
+    },
+    "everyWeek": "Every week",
+    "buttons": {
+      "save": "Save",
+      "delete": "Delete",
+      "cancel": "Cancel",
+      "done": "Done"
+    },
+    "toastSaved": "Notification created",
+    "toastDeleted": "Notification deleted",
+    "activitySaving": "Saving",
+    "activityDeleting": "Deleting"
+  },
+  "notifications": {
+    "permissions": {
+      "title": "Notifications Permission",
+      "message": "We need permission to send you routine reminders",
+      "denied": "Permission denied. You can enable it in settings later."
+    },
+    "routineTitle": "Time for your routine {{routineName}}",
+    "routineBody": "Don't forget to train today!",
+    "testTitle": "Test Notification",
+    "testBody": "Notifications are working perfectly!",
+    "days": {
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "saturday": "Saturday",
+      "sunday": "Sunday"
+    },
+    "errors": {
+      "scheduling": "Error scheduling notifications",
+      "canceling": "Error canceling notifications"
+    }
+  },
+  "deleteRoutine": {
+    "title": "Delete"
+  },
+  "MedalModal": {
+    "genialButton": "Great!",
+    "unlockedOn": "Unlocked on"
+  },
+  "InfoModal": {
+    "deleteConfirmTitle": "Delete Workout",
+    "deleteConfirmMessage": "Are you sure you want to delete? This action cannot be undone.",
+    "details": "Details",
+    "deleteWarning": "Deleting this routine will also remove all associated notifications.",
+    "deleteWarning2": "Your completed workout history will be kept.",
+    "buttons": {
+      "delete": "Delete",
+      "cancel": "Cancel"
+    }
+  },
+  "muscles": {
+    "abdominals": "Abdominals",
+    "adductors": "Adductors",
+    "shoulders": "Shoulders",
+    "biceps": "Biceps",
+    "calves": "Calves",
+    "chest": "Chest",
+    "forearms": "Forearms",
+    "glutes": "Glutes",
+    "hamstrings": "Hamstrings",
+    "lats": "Lats",
+    "lower back": "Lower Back",
+    "middle back": "Middle Back",
+    "neck": "Neck",
+    "quadriceps": "Quadriceps",
+    "traps": "Traps",
+    "triceps": "Triceps"
+  },
+  "PremiumGate": {
+    "headerTitle": "Pro feature",
+    "subtitle": "Unlock",
+    "button": "Upgrade to Pro"
+  }
+}

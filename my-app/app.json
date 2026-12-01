@@ -1,0 +1,78 @@
+{
+  "expo": {
+    "name": "doit",
+    "slug": "Doo-It",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icons/spark-logo.png",
+    "scheme": "dooit",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "permissions": [
+        "INTERNET"
+      ],
+      "blockedPermissions": [
+        "RECORD_AUDIO",
+        "ACTIVITY_RECOGNITION"
+      ],
+      "userInterfaceStyle": "automatic",
+      "package": "com.example.dooit",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icons/icon-logo.png",
+        "monochromeImage": "./assets/icons/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "ios": {
+      "userInterfaceStyle": "automatic",
+      "supportsTablet": false,
+      "icon": "./assets/icons/ios-light.png",
+      "bundleIdentifier": "com.example.dooit"
+    },
+    "newArchEnabled": true,
+    "experiments": {
+      "typedRoutes": true
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 36,
+            "targetSdkVersion": 36,
+            "buildToolsVersion": "34.0.0"
+          }
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icons/notification-icon.png",
+          "color": "#ffffff",
+          "sounds": [
+            "./assets/sounds/reminder_chime.wav"
+          ]
+        }
+      ],
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/icons/splash-icon-light.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#f4f4f6",
+          "dark": {
+            "image": "./assets/icons/splash-icon-dark.png",
+            "backgroundColor": "#141414"
+          },
+          "light": {
+            "image": "./assets/icons/splash-icon-light.png",
+            "backgroundColor": "#f4f4f6"
+          }
+        }
+      ],
+      "expo-asset",
+      "expo-router"
+    ]
+  }
+}

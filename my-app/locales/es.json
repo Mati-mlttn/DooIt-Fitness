@@ -1,0 +1,955 @@
+{
+  "medals": {
+    "title": "Logros",
+    "description": "Completa entrenamientos",
+    "subtitle": "Medallas",
+    "categories": {
+      "minutes": {
+        "name": "Tiempo de Entrenamiento",
+        "description": "Minutos totales entrenando"
+      },
+      "months": {
+        "name": "Consistencia",
+        "description": "Meses usando la app"
+      },
+      "muscles": {
+        "name": "Explorador Muscular",
+        "description": "Grupos musculares diferentes entrenados"
+      },
+      "routines": {
+        "name": "Maestro de Rutinas",
+        "description": "Total de rutinas completadas"
+      },
+      "sets": {
+        "name": "Rey del Volumen",
+        "description": "Total de series completadas"
+      }
+    },
+    "minutes": {
+      "beginner": {
+        "name": "Primeros Pasos",
+        "description": "Completa 1000 minutos de entrenamiento"
+      },
+      "dedicated": {
+        "name": "Dedicado",
+        "description": "Completa 10000 minutos de entrenamiento"
+      },
+      "committed": {
+        "name": "Comprometido",
+        "description": "Completa 100000 minutos de entrenamiento"
+      }
+    },
+    "months": {
+      "starter": {
+        "name": "Primeros Meses",
+        "description": "Usa la app por 3 meses"
+      },
+      "consistent": {
+        "name": "Consistente",
+        "description": "Usa la app por 6 meses"
+      },
+      "persistent": {
+        "name": "Persistente",
+        "description": "Usa la app por 1 año"
+      }
+    },
+    "muscles": {
+      "explorer": {
+        "name": "Explorador",
+        "description": "Entrena 4 grupos musculares diferentes"
+      },
+      "diverse": {
+        "name": "Diverso",
+        "description": "Entrena 8 grupos musculares diferentes"
+      },
+      "balanced": {
+        "name": "Equilibrado",
+        "description": "Entrena 16 grupos musculares diferentes"
+      }
+    },
+    "routines": {
+      "beginner": {
+        "name": "Principiante",
+        "description": "Completa 20 rutinas"
+      },
+      "active": {
+        "name": "Activo",
+        "description": "Completa 100 rutinas"
+      },
+      "dedicated": {
+        "name": "Dedicado",
+        "description": "Completa 700 rutinas"
+      }
+    },
+    "sets": {
+      "starter": {
+        "name": "Principiante",
+        "description": "Completa 1000 series"
+      },
+      "strong": {
+        "name": "Fuerte",
+        "description": "Completa 2500 series"
+      },
+      "powerful": {
+        "name": "Poderoso",
+        "description": "Completa 5000 series"
+      }
+    },
+    "unlocked": "Desbloqueada",
+    "locked": "Bloqueada",
+    "progress": "Progreso: "
+  },
+  "onboarding": {
+    "subtitle": "Tu compañero personal de fitness para seguir entrenamientos y crear hábitos saludables.",
+    "formTitle": "Cuéntanos sobre ti",
+    "formSubtitle": "Esta información nos ayudará a personalizar tu experiencia",
+    "feature1Title": "Crea y personaliza tus entrenamientos",
+    "feature2Title": "Completa entrenamientos y gana medallas",
+    "feature3Title": "Sigue y registra tus entrenamientos",
+    "language": "Idioma",
+    "measureSystem": "Sistema de medida",
+    "name": "Nombre",
+    "namePlaceholder": "Tu nombre",
+    "age": "Edad",
+    "weight": "Peso",
+    "height": "Altura",
+    "currentGoal": "Objetivo actual",
+    "mode1": "Volumen",
+    "mode2": "Definición",
+    "mode3": "Balance",
+    "buttons": {
+      "start": "Comenzar",
+      "back": "Volver",
+      "complete": "Vamos",
+      "next": "Siguiente"
+    },
+    "metricSystem": "Métrico",
+    "imperialSystem": "Imperial",
+    "errors": {
+      "nameRequired": "El nombre es requerido",
+      "nameTooLong": "Máximo 15 caracteres",
+      "onlyLetters": "Solo se permiten letras",
+      "ageRequired": "La edad es requerida",
+      "ageRange": "Debe tener entre 14 y 80 años",
+      "weightRequired": "El peso es requerido",
+      "weightRangeKG": "El peso debe estar entre 30 y 130 kg",
+      "weightRangeLBS": "El peso debe estar entre 66 y 286 lbs",
+      "heightRequired": "La altura es requerida",
+      "heightRangeCM": "La altura debe estar entre 140 y 220 cm",
+      "heightRangeINCH": "La altura debe estar entre 55 y 87 pulgadas",
+      "onlyNumbers": "Solo se permiten números",
+      "validationTitle": "Error de validación",
+      "validationMessage": "Por favor, corrige los errores en el formulario"
+    }
+  },
+  "index": {
+    "loading": "Cargando datos...",
+    "routinesToday": "Rutinas Hoy",
+    "daysStreak": "{{count}} días seguidos",
+    "noStreak": "Sin racha",
+    "total": "Total",
+    "routines": "rutinas"
+  },
+  "months": {
+    "january": "Enero",
+    "february": "Febrero",
+    "march": "Marzo",
+    "april": "Abril",
+    "may": "Mayo",
+    "june": "Junio",
+    "july": "Julio",
+    "august": "Agosto",
+    "september": "Septiembre",
+    "october": "Octubre",
+    "november": "Noviembre",
+    "december": "Diciembre"
+  },
+  "days": {
+    "monday": "Lunes",
+    "tuesday": "Martes",
+    "wednesday": "Miércoles",
+    "thursday": "Jueves",
+    "friday": "Viernes",
+    "saturday": "Sábado",
+    "sunday": "Domingo"
+  },
+  "stackedCards": {
+    "quotes": {
+      "1": {
+        "title": "El 80% del éxito es mostrar consistencia",
+        "subtitle": "La constancia supera al talento cuando el talento no es constante"
+      },
+      "2": {
+        "title": "¿Sabías que el ejercicio mejora la memoria?",
+        "subtitle": "30 minutos de actividad física aumentan la neurogénesis"
+      },
+      "3": {
+        "title": "Los campeones se forjan cuando nadie los ve",
+        "subtitle": "El verdadero trabajo sucede en la oscuridad del gimnasio"
+      },
+      "4": {
+        "title": "La proteína: Tu aliada para la recuperación",
+        "subtitle": "Consume 0.8-1.2g por kg de peso corporal diariamente"
+      },
+      "5": {
+        "title": "El dolor que sientes hoy será la fuerza que sentirás mañana",
+        "subtitle": "Cada repetición te acerca a tu mejor versión"
+      },
+      "6": {
+        "title": "El descanso es parte del entrenamiento",
+        "subtitle": "Tus músculos crecen durante el sueño, no en el gimnasio"
+      }
+    },
+    "categories": {
+      "mindset": "Mindset",
+      "science": "Ciencia",
+      "inspiration": "Inspiración",
+      "nutrition": "Nutrición",
+      "motivation": "Motivación",
+      "recovery": "Recuperación"
+    },
+    "types": {
+      "motivational": "Motivacional",
+      "educational": "Educativo"
+    },
+    "selectSourceTitle": "Selecciona una fuente",
+    "selectSourceMessage": "Elige la fuente que quieres leer:",
+    "readMore": "Siguiente"
+  },
+  "common": {
+    "cancel": "Cancelar",
+    "error": "Error"
+  },
+  "weightCard": {
+    "label": "Peso",
+    "messagePart1": "¡Buen trabajo! Vas por buen camino.",
+    "messagePart2Start": "Solo te faltan ",
+    "messagePart2End": " para llegar a tu objetivo."
+  },
+  "muscleScreen": {
+    "title": "Músculos",
+    "exerciseCountLabel": "ejercicios disponibles",
+    "growthDifficulty": {
+      "hard": "Crecimiento Difícil",
+      "moderate": "Crecimiento Moderado",
+      "easy": "Crecimiento Fácil",
+      "unknown": "Desconocido"
+    },
+    "growthZoneStatus": {
+      "growth": "Zona de crecimiento",
+      "focus": "Zona de enfoque",
+      "unknown": "Desconocida"
+    },
+    "muscleNames": {
+      "abdominals": "Abdominales",
+      "adductors": "Aductores",
+      "shoulders": "Hombros",
+      "biceps": "Bíceps",
+      "calves": "Pantorrillas",
+      "chest": "Pectorales",
+      "forearms": "Antebrazos",
+      "glutes": "Glúteos",
+      "hamstrings": "Isquiotibiales",
+      "lats": "Dorsales",
+      "lower back": "Espalda baja",
+      "middle back": "Espalda media",
+      "neck": "Cuello",
+      "quadriceps": "Cuádriceps",
+      "traps": "Trapecios",
+      "triceps": "Tríceps"
+    }
+  },
+  "exerciseDetails": {
+    "difficultyLabel": "Dificultad",
+    "equipmentLabel": "Equipo",
+    "searchPlaceholder": "Buscar ejercicios...",
+    "noResultsFound": "No se encontraron ejercicios",
+    "noExercisesAvailable": "No hay ejercicios disponibles",
+    "all": "Todos",
+    "difficultyLevels": {
+      "beginner": "Principiante",
+      "intermediate": "Intermedio",
+      "expert": "Experto"
+    },
+    "back": "Volver",
+    "exercises": "Ejercicios"
+  },
+  "muscleInfo": {
+    "information": "Información",
+    "muscleGroup": "Grupo muscular",
+    "functions": "Funciones",
+    "importance": "Importancia",
+    "idealFrequency": "Frecuencia ideal",
+    "injuryPrevention": "Prevención de lesiones",
+    "stretch": "Estiramiento",
+    "recovery": "Descanso",
+    "hydration": "Hidratación",
+    "info": "Info"
+  },
+  "routinesScreen": {
+    "title": "Rutinas",
+    "createRoutineButton": "Rutina",
+    "emptyStateCreateButton": "Crear rutina",
+    "helpButtonLabel": "Ayuda",
+    "buttonTitleEndurance": "Cardio",
+    "buttonTitleStrength": "Fuerza",
+    "buttonSubtitleEndurance": "Crea rutinas enfocadas en ejercicios como bicicleta estática, corredora o elíptica para mejorar tu condición física.",
+    "buttonSubtitleStrength": "Crea rutinas enfocadas en ejercicios de fuerza y levantamiento de pesas para aumentar tu masa muscular y fuerza."
+  },
+  "EmptyRoutinesState": {
+    "subtitle": "Parece que aún no has creado ninguna rutina de entrenamiento"
+  },
+  "RoutineDetailBottomSheet": {
+    "reminderMessage": "Recuerda mantener una hidratación adecuada durante tu entrenamiento.",
+    "startButton": "Iniciar",
+    "resumeButton": "Reanudar",
+    "pauseButton": "Pausa",
+    "endButton": "Finalizar",
+    "modalClose": "Cerrar",
+    "setLabel": "Serie",
+    "repsLabel": " reps",
+    "weightLabel": "Peso opcional",
+    "completedButton": "Completado",
+    "toastMessage": "Rutina completada",
+    "toastActivity": "Bien hecho, sigue así",
+    "restTitle": "Descanso"
+  },
+  "CreateRoutineForm": {
+    "headerTitle": "Nueva Rutina",
+    "headerSubtitle": "Elige un nombre y los ejercicios que quieras",
+    "step1Title": "Paso 1",
+    "step1Description": "Dale un nombre a tu rutina",
+    "step2Title": "Paso 2",
+    "step2Description": "Agrega ejercicios a tu rutina",
+    "routineNameLabel": "Nombre de la rutina",
+    "routineNamePlaceholder": "Ej. Entrenamiento de Pecho",
+    "searchExercisesLabel": "Buscar ejercicios",
+    "orSeparator": "o",
+    "customExerciseLabel": "Crear ejercicio personalizado",
+    "customExercisePlaceholder": "Nombre del ejercicio...",
+    "primaryMuscleLabel": "Músculo Principal",
+    "selectPrimaryMusclePlaceholder": "Seleccionar músculo principal",
+    "selectPrimaryMuscleTitle": "Músculo Principal",
+    "createExerciseButton": "Crear Ejercicio",
+    "maxExercisesReached": "Número máximo de ejercicios alcanzado",
+    "exercisesLabel": "Ejercicios",
+    "nextButton": "Siguiente",
+    "backButton": "Volver",
+    "createRoutineButton": "Crear Rutina",
+    "toastMessage": "Rutina creada",
+    "toastActivity": "Listo para comenzar"
+  },
+  "CreateCardio": {
+    "headerTitle": "Nueva Rutina",
+    "headerSubtitle": "Elige un nombre y tus ejercicios de cardio",
+    "createRoutineButton": "Crear Rutina",
+    "routineNameLabel": "Nombre de la rutina",
+    "routineNamePlaceholder": "Ej. Cardio matutino",
+    "selectRoutineLabel": "Seleccionar ejercicios",
+    "selectRoutinePlaceholder": "Toca para ver ejercicios",
+    "selectedExercises": "seleccionados",
+    "exercisesListTitle": "Ejercicios",
+    "exerciseDuration": "Duración",
+    "exerciseKcal": "Kcal:",
+    "intensity": "Intensidad",
+    "intensityLow": "Baja",
+    "intensityMedium": "Media",
+    "intensityHigh": "Alta",
+    "alertTitle": "Pro Requerido",
+    "alertAccept": "Aceptar",
+    "alertMessagge": "es una característica exclusiva de Pro",
+    "alertMessagge2": "Has alcanzado el límite de rutinas gratuitas. Actualiza a Pro para crear rutinas ilimitadas.",
+    "alertFeatureGraphs": "Gráficos de Progreso",
+    "alertFeatureNotification": "Recordatorios y Notificaciones",
+    "alertFeatureMedals": "Medallas y logros",
+    "errors": {
+      "requiredFields": "Por favor completa todos los campos requeridos",
+      "noExercises": "Por favor agrega al menos un ejercicio con duración válida",
+      "createFailed": "Ocurrió un error al crear el entrenamiento cardiovascular"
+    }
+  },
+  "CardioDetail": {
+    "startButton": "Iniciar",
+    "completeButton": "Finalizar",
+    "endButton": "Cancelar",
+    "instructionTitle": "Instrucciones",
+    "remainingTime": "Tiempo restante",
+    "exercices": "Ejercicios",
+    "objetiveMuscles": "Músculos objetivo",
+    "equipment": "Equipo",
+    "workoutDone": "¡Rutina Completada!",
+    "exerciseDone": "¡Ejercicio Completado!",
+    "nextExercise": "Siguiente",
+    "intensity": "Intensidad",
+    "duration": "Duración",
+    "calories": "Calorías"
+  },
+  "RoutineCard": {
+    "tagStrength": "Fuerza",
+    "tagCardio": "Cardio"
+  },
+  "ExerciseSearchBar": {
+    "placeholder": "Escriba y seleccione de la lista...",
+    "noResultsTitle": "No se encontraron ejercicios",
+    "noResultsSubtitle": "Intenta con otra búsqueda"
+  },
+  "ExerciseItem": {
+    "addSetButton": "Añadir set",
+    "maxSetsReached": "Máximo {{max}} sets",
+    "restTimeLabel": "Tiempo de Descanso",
+    "minutesUnit": "min"
+  },
+  "WorkoutHistoryScreen": {
+    "title": "Historial",
+    "todayButton": "Hoy",
+    "exerciseCountSingle": "ejercicio",
+    "exerciseCountPlural": "ejercicios",
+    "exerciseCount_one": "{{count}} ejercicio",
+    "exerciseCount_other": "{{count}} ejercicios",
+    "setCount_one": "{{count}} serie",
+    "setCount_other": "{{count}} series",
+    "activityCount_one": "{{count}} actividad",
+    "activityCount_other": "{{count}} actividades",
+    "strengthLabel": "Fuerza",
+    "cardioLabel": "Cardio",
+    "totalLabel": "Total",
+    "previousMonth": "Mes anterior",
+    "nextMonth": "Mes siguiente",
+    "noWorkoutsTitle": "No hay entrenamientos",
+    "noWorkoutsSubtitle": "para este día",
+    "durationMinutes": "{{minutes}} min",
+    "durationHoursMinutes": "{{hours}} h {{minutes}} m",
+    "durationHours": "{{hours}} h",
+    "monthFormat": "MMMM yyyy",
+    "morning": "Mañana",
+    "afternoon": "Tarde",
+    "evening": "Noche",
+    "shareButton": "Compartir",
+    "closeButton": "Cerrar"
+  },
+  "ShareWorkoutScreen": {
+    "collectionsButton": "Colección",
+    "collectionsTitle": "Elige una colección",
+    "designCount_one": "{{count}} diseño",
+    "designCount_other": "{{count}} diseños",
+    "collections": {
+      "original": "Original"
+    },
+    "infoTitleMessage": "Recomendación",
+    "infoMessage": "Se recomienda descargar o guardar la imagen en el dispositivo y luego compartirla para mantener la máxima calidad.",
+    "title": "Compartir"
+  },
+  "ProfileScreen": {
+    "title": "Perfil",
+    "settingButton": "Configuración",
+    "modeVolumen": "Actualmente en Volumen",
+    "modeDefinicion": "Actualmente en Definición",
+    "modeBalance": "Actualmente en Balance",
+    "occupationPlaceholder": "Profesión",
+    "namePlaceholder": "Tu nombre",
+    "statusAvailable": "Disponible para entrenar",
+    "buttonResume": "Logros",
+    "buttonFood": "Mi plan",
+    "comingSoonTitle": "Próximamente",
+    "comingSoonMessage": "Esta función estará disponible pronto",
+    "comingSoonClose": "Cerrar",
+    "infoAge": "Edad",
+    "infoHeight": "Altura",
+    "infoWeight": "Peso",
+    "infoTargetWeight": "Meta",
+    "yearsSuffix": "años",
+    "heightUnit": "cm",
+    "weightUnit": "Kg",
+    "noValue": "N/A"
+  },
+  "WeightTracking": {
+    "title": "Seguimiento de peso",
+    "subtitle": "Registra tu progreso",
+    "cardTitle": "Progreso de peso",
+    "currentWeight": "Peso actual",
+    "firstMeasurement": "Tu primer pesaje",
+    "periodChange": "Cambio {{value}} {{unit}}",
+    "goal": "Meta",
+    "noGoal": "Sin objetivo definido",
+    "remaining": "Faltan {{value}} {{unit}}",
+    "remainingLabel": "Distancia a la meta",
+    "goalProgress": "Progreso",
+    "today": "Hoy",
+    "range7Days": "7D",
+    "range30Days": "30D",
+    "range3Months": "3M",
+    "rangeAll": "Todo",
+    "newMeasurement": "Nuevo pesaje",
+    "newMeasurementHint": "El pesaje de hoy actualizará tu perfil",
+    "save": "Registrar",
+    "history": "Historial",
+    "measurementCount_one": "{{count}} registro",
+    "measurementCount_other": "{{count}} registros",
+    "invalidWeight": "Ingresa un peso válido",
+    "loadError": "No pudimos cargar tus pesajes",
+    "saveError": "No pudimos guardar el pesaje"
+  },
+  "AgeSelector": {
+    "title": "Seleccionar Edad",
+    "subtitle": "Indica tu edad actual",
+    "summaryTitle": "Información personal",
+    "summaryDescription": "Tu edad ayuda a personalizar la experiencia dentro de la aplicación.",
+    "valueTitle": "Edad",
+    "rangeLabel": "Rango disponible",
+    "updateButton": "Actualizar",
+    "cancelButton": "Cancelar",
+    "unit": "Años"
+  },
+  "HeightSelector": {
+    "title": "Seleccionar Altura",
+    "subtitle": "Indica tu altura actual",
+    "rangeLabel": "Rango disponible",
+    "updateButton": "Actualizar",
+    "cancelButton": "Cancelar",
+    "unit": "cm"
+  },
+  "WeightSelector": {
+    "title": "Seleccionar Peso",
+    "subtitle": "Indica tu peso actual",
+    "rangeLabel": "Rango disponible",
+    "updateButton": "Actualizar",
+    "cancelButton": "Cancelar",
+    "unit": "kg"
+  },
+  "CustomWeightObjective": {
+    "headerTitle": "Meta deseada",
+    "headerSubtitle": "Meta deseada",
+    "subtitle": "Define el peso que quieres alcanzar.",
+    "rangeLabel": "Rango disponible",
+    "unitSymbol": "kg",
+    "buttonUpdate": "Actualizar",
+    "buttonCancel": "Cancelar"
+  },
+  "BMIVisualSection": {
+    "title": "IMC",
+    "note": "Debe considerarse como una guía aproximativa, pues puede no corresponder al mismo grado de gordura en diferentes individuos.",
+    "categories": {
+      "underweight": "Bajo peso",
+      "normal": "Normal",
+      "overweight": "Sobrepeso",
+      "obesity1": "Obesidad",
+      "obesity2": "Obesidad morbida"
+    }
+  },
+  "DatePickerBottom": {
+    "title": "Seleccionar fecha",
+    "subtitle": "Elige el mes y el año que quieres consultar",
+    "selectedPeriod": "Período seleccionado"
+  },
+  "ResumeDetail": {
+    "headerTitle": "Reporte",
+    "reminderText": "Este resumen mensual te muestra cómo has avanzado en tus rutinas, la consistencia y el esfuerzo que has puesto en cada sesión.",
+    "sections": {
+      "stats": "Estadísticas del mes",
+      "muscles": "Músculos más trabajados",
+      "activity": "Actividad Anual"
+    },
+    "heatmap": {
+      "less": "Menos",
+      "more": "Mas"
+    },
+    "statsLabels": {
+      "routines": "Rutinas",
+      "exercises": "Ejercicios",
+      "reps": "Repeticiones",
+      "sets": "Series",
+      "totalTime": "Total"
+    },
+    "cards": {
+      "bestDay": "Mejor día",
+      "days": "Días",
+      "completed": "Completados",
+      "routines": "Rutinas",
+      "caloriesBurned": "Calorías quemadas"
+    },
+    "calendar": {
+      "weekDays": [
+        "L",
+        "M",
+        "M",
+        "J",
+        "V",
+        "S",
+        "D"
+      ]
+    },
+    "musclesOthers": "otros",
+    "muscleNote": "(*) Los porcentajes indican el cambio respecto al mes anterior: + aumento, - disminución",
+    "monthPicker": {
+      "title": "Seleccionar Mes",
+      "cancel": "Cancelar",
+      "confirm": "Confirmar"
+    },
+    "thisMonth": "Este mes",
+    "selectDate": "Seleccionar Fecha",
+    "month": "Mes",
+    "year": "Año",
+    "confirm": "Confirmar",
+    "cancel": "Cancelar",
+    "placeholders": {
+      "noData": "Sin datos",
+      "noWorkouts": "Ejercicios"
+    },
+    "units": {
+      "hours": "h",
+      "minutes": "m",
+      "calories": "Kcal"
+    }
+  },
+  "SettingsModal": {
+    "headerTitle": "Ajustes",
+    "headerSubtitle": "Personaliza la aplicación y administra tus datos.",
+    "notes": "Notas del Parche",
+    "creditsTitle": "Créditos y Agradecimientos",
+    "sections": {
+      "language": "Idioma",
+      "data": "Datos y Privacidad",
+      "app": "Preferencias",
+      "about": "Acerca de"
+    },
+    "privacy": {
+      "title": "Política de privacidad",
+      "description": "Consulta cómo protegemos y gestionamos tus datos."
+    },
+    "creditsSummary": {
+      "title": "Créditos",
+      "description": "Recursos y tecnologías utilizados en la aplicación."
+    },
+    "version": {
+      "versionLabel": "Versión {{version}}",
+      "buildLabel": "Compilación {{build}}"
+    },
+    "profilePhoto": {
+      "title": "Editar información",
+      "description": "Cambia tu foto y tu nombre",
+      "sheetTitle": "Editar información",
+      "sheetSubtitle": "Actualiza tu foto y tu nombre",
+      "nameLabel": "Nombre",
+      "save": "Guardar",
+      "remove": "Eliminar foto",
+      "cancel": "Cancelar",
+      "removeTitle": "Eliminar foto",
+      "removeMessage": "Se quitará la foto y volverá a mostrarse el icono de perfil.",
+      "errorTitle": "No se pudo actualizar la foto",
+      "errorMessage": "Inténtalo de nuevo."
+    },
+    "settings": {
+      "changeLanguage": {
+        "title": "Idioma",
+        "subtitle": "Elige el idioma",
+        "description": "{currentLanguage}"
+      },
+      "changeMetric": {
+        "title": "Sistema de Medidas",
+        "subtitle": "Define cómo se muestran el peso y la altura",
+        "description": "{currentMetric}",
+        "metric": "Métrico (kg, cm)",
+        "imperial": "Imperial (lbs, inches)"
+      },
+      "appearance": {
+        "title": "Apariencia",
+        "subtitle": "Elige cómo se ve la app",
+        "light": "Claro",
+        "dark": "Oscuro",
+        "system": "Sistema",
+        "lightDescription": "Fondo claro y texto oscuro",
+        "darkDescription": "Fondo oscuro y texto claro",
+        "systemDescription": "Sigue el tema del dispositivo"
+      },
+      "rateApp": {
+        "title": "Calificar la app",
+        "description": "Danos tu opinión"
+      },
+      "upgrade": {
+        "title": "Actualizar a Pro",
+        "description": ""
+      },
+      "deleteData": {
+        "title": "Eliminar datos",
+        "description": "Borrar todos tus datos"
+      },
+      "about": {
+        "title": "Acerca de",
+        "description": "Versión 1.0.0"
+      }
+    },
+    "languageOptions": {
+      "spanish": "Español",
+      "english": "English"
+    },
+    "deleteAlert": {
+      "title": "Eliminar datos",
+      "message": "¿Estás seguro de que quieres eliminar todos tus datos? Esta acción no se puede deshacer.",
+      "cancel": "Cancelar",
+      "delete": "Eliminar"
+    },
+    "deleteModal": {
+      "title": "Eliminar Todos los Datos",
+      "description": "Esta acción eliminará permanentemente:",
+      "items": {
+        "routines": "Todas tus rutinas",
+        "history": "Historial de ejercicios y progreso",
+        "notifications": "Configuración de notificaciones",
+        "preferences": "Preferencias y configuración de la app"
+      },
+      "warning": "Esta acción no se puede deshacer. ¿Estás seguro de que quieres continuar?",
+      "buttons": {
+        "cancel": "Cancelar",
+        "delete": "Eliminar Todo"
+      }
+    },
+    "exportSuccess": {
+      "title": "Datos Exportados",
+      "message": "Tus datos han sido exportados exitosamente"
+    },
+    "backup": {
+      "title": "Copia de seguridad",
+      "subtitle": "Guarda tus datos o restaura una copia anterior",
+      "localOnly": "La copia se crea en tu dispositivo y no se envía a ningún servidor.",
+      "categories": {
+        "strengthRoutines": {
+          "title": "Rutinas de fuerza",
+          "description": "Ejercicios, series, repeticiones y descansos."
+        },
+        "cardioRoutines": {
+          "title": "Rutinas de cardio",
+          "description": "Actividades, duración e intensidad configuradas."
+        },
+        "workoutHistory": {
+          "title": "Historial de entrenamientos",
+          "description": "Sesiones de fuerza y cardio ya realizadas."
+        },
+        "bodyWeight": {
+          "title": "Registro de peso corporal",
+          "description": "Peso actual, objetivo e historial de mediciones."
+        }
+      },
+      "export": {
+        "title": "Exportar datos",
+        "description": "Crea un archivo JSON que puedes guardar o compartir.",
+        "selectDescription": "Selecciona todo lo que quieres incluir en esta copia.",
+        "successTitle": "Copia creada",
+        "successMessage": "El archivo se creó correctamente y está listo para guardarse."
+      },
+      "import": {
+        "title": "Importar datos",
+        "description": "Selecciona una copia de seguridad creada por doit",
+        "reviewDescription": "Revisa el archivo y elige qué datos quieres restaurar.",
+        "validFile": "Copia de seguridad válida",
+        "selectTitle": "Contenido que se importará",
+        "modeTitle": "Cómo importar",
+        "itemCount": "{{count}} elementos",
+        "modeDescription": {
+          "merge": "Conserva tus datos actuales y añade únicamente los elementos que no estén repetidos.",
+          "replace": "Sustituye solo las categorías seleccionadas. Los demás datos no se modificarán."
+        },
+        "confirm": {
+          "merge": {
+            "title": "Combinar datos",
+            "message": "Se añadirán los datos nuevos de esta copia y se conservarán los actuales."
+          },
+          "replace": {
+            "title": "Reemplazar datos",
+            "message": "Los datos actuales de las categorías seleccionadas serán reemplazados. Esta acción no se puede deshacer."
+          }
+        },
+        "successTitle": "Importación completada",
+        "successMessage": "Los datos seleccionados se restauraron correctamente."
+      },
+      "modes": {
+        "merge": "Combinar",
+        "replace": "Reemplazar"
+      },
+      "actions": {
+        "export": "Exportar copia",
+        "import": "Importar selección",
+        "cancel": "Cancelar",
+        "done": "Listo"
+      },
+      "errors": {
+        "title": "No se pudo completar",
+        "invalid-file": "El archivo no es una copia de seguridad válida de doit",
+        "unsupported-version": "Esta versión de la copia todavía no es compatible con la app.",
+        "file-too-large": "El archivo seleccionado es demasiado grande.",
+        "sharing-unavailable": "No se puede compartir el archivo en este dispositivo.",
+        "no-selection": "Selecciona al menos una categoría.",
+        "generic": "Ocurrió un error inesperado. Inténtalo nuevamente."
+      }
+    },
+    "buttons": {
+      "save": "Guardar"
+    },
+    "appInfo": {
+      "title": "Hecho con corazón",
+      "subtitle": "Creado con pasión para ayudarte a alcanzar tus metas fitness."
+    },
+    "credits": {
+      "exercisesData": "Datos de ejercicios proporcionados por:",
+      "modal": {
+        "title": "Créditos",
+        "subtitle": "Tecnologías y recursos que hacen posible doit",
+        "resourcesTitle": "Recursos utilizados",
+        "exerciseDatabase": {
+          "title": "Base de Datos de Ejercicios",
+          "description": "Datos de ejercicios proporcionados por yuhonas/free-exercise-db"
+        },
+        "expoIcons": {
+          "title": "Iconos de Expo",
+          "description": "Hermosos iconos proporcionados por @expo/vector-icons"
+        },
+        "developmentFramework": {
+          "title": "Framework de Desarrollo",
+          "description": "Construido con Expo y React Native"
+        },
+        "cardioIcons": {
+          "title": "Iconos de Cardio",
+          "description": "Hermosos iconos diseñados por Leremy de Flaticon"
+        },
+        "iconsax": {
+          "title": "Iconsax",
+          "description": "Hermosos iconos proporcionados por Iconsax React"
+        }
+      }
+    }
+  },
+  "RoutineHelp": {
+    "eyebrow": "GUÍA RÁPIDA",
+    "title": "Cómo crear una rutina",
+    "tipsTitle": "Organiza tu entrenamiento en tres pasos sencillos.",
+    "step": "PASO {{number}}",
+    "progress": {
+      "name": "Nombre",
+      "exercises": "Ejercicios",
+      "customize": "Ajustes"
+    },
+    "cards": {
+      "name": {
+        "title": "Ponle un nombre",
+        "description": "Elige un nombre que te permita reconocer fácilmente la rutina."
+      },
+      "addExercises": {
+        "title": "Añade los ejercicios",
+        "description": "Busca y selecciona los ejercicios que quieres incluir en tu entrenamiento."
+      },
+      "customize": {
+        "title": "Personaliza cada ejercicio",
+        "description": "Configura series y repeticiones en fuerza, o tiempo e intensidad en cardio."
+      }
+    },
+    "actionHint": "Primero elige entre Fuerza o Cardio.",
+    "createButton": "Crear una rutina"
+  },
+  "TabNavigator": {
+    "home": "Reporte",
+    "muscles": "Músculos",
+    "routines": "Rutinas",
+    "history": "Historial",
+    "profile": "Perfil",
+    "cardio": "Cardio"
+  },
+  "NotificationModal": {
+    "title": "Recordatorio de Rutina",
+    "summaryTitle": "Recordatorio semanal",
+    "selectDaysTitle": "Selecciona días y hora para recibir notificaciones",
+    "scheduleTitle": "Programación",
+    "detailsTitle": "Detalles",
+    "timeLabel": "Hora",
+    "daysLabel": "Días de la semana",
+    "selectedDays": "{{count}} de 7",
+    "notConfigured": "Sin configurar",
+    "timeZoneLabel": "Zona horaria",
+    "repeatLabel": "Repetición",
+    "selectTimeTitle": "Hora de la notificación",
+    "editTime": "Editar",
+    "daysOfWeek": {
+      "monday": "L",
+      "tuesday": "M",
+      "wednesday": "X",
+      "thursday": "J",
+      "friday": "V",
+      "saturday": "S",
+      "sunday": "D"
+    },
+    "everyWeek": "Cada semana",
+    "buttons": {
+      "save": "Guardar",
+      "delete": "Eliminar",
+      "cancel": "Cancelar",
+      "done": "Listo"
+    },
+    "toastSaved": "Notificación creada",
+    "toastDeleted": "Notificación eliminada",
+    "activitySaving": "Guardando",
+    "activityDeleting": "Eliminando"
+  },
+  "notifications": {
+    "permissions": {
+      "title": "Permisos de notificaciones",
+      "message": "Necesitamos permiso para enviarte recordatorios de rutinas",
+      "denied": "Permiso denegado. Puedes activarlo en ajustes más tarde."
+    },
+    "routineTitle": "Hora de tu rutina {{routineName}}",
+    "routineBody": "¡No olvides entrenar hoy!",
+    "testTitle": "Notificación de Prueba",
+    "testBody": "¡Las notificaciones funcionan perfectamente!",
+    "days": {
+      "monday": "Lunes",
+      "tuesday": "Martes",
+      "wednesday": "Miércoles",
+      "thursday": "Jueves",
+      "friday": "Viernes",
+      "saturday": "Sábado",
+      "sunday": "Domingo"
+    },
+    "errors": {
+      "scheduling": "Error al programar notificaciones",
+      "canceling": "Error al cancelar notificaciones"
+    }
+  },
+  "deleteRoutine": {
+    "title": "Eliminar"
+  },
+  "MedalModal": {
+    "genialButton": "¡Genial!",
+    "unlockedOn": "Desbloqueada el"
+  },
+  "InfoModal": {
+    "deleteConfirmTitle": "Eliminar Rutina",
+    "deleteConfirmMessage": "¿Estás seguro de que quieres eliminar? Esta acción no se puede deshacer.",
+    "details": "Detalles",
+    "deleteWarning": "Eliminar esta rutina también eliminará todas las notificaciones asociadas.",
+    "deleteWarning2": "El historial de rutinas completadas se mantendrá.",
+    "buttons": {
+      "delete": "Eliminar",
+      "cancel": "Cancelar"
+    }
+  },
+  "muscles": {
+    "abdominals": "Abdominales",
+    "adductors": "Aductores",
+    "shoulders": "Hombros",
+    "biceps": "Bíceps",
+    "calves": "Pantorrillas",
+    "chest": "Pectorales",
+    "forearms": "Antebrazos",
+    "glutes": "Glúteos",
+    "hamstrings": "Isquiotibiales",
+    "lats": "Dorsales",
+    "lower back": "Espalda baja",
+    "middle back": "Espalda media",
+    "neck": "Cuello",
+    "quadriceps": "Cuádriceps",
+    "traps": "Trapecios",
+    "triceps": "Tríceps"
+  },
+  "PremiumGate": {
+    "headerTitle": "Característica pro",
+    "subtitle": "Desbloquea",
+    "button": "Actualizar a Pro"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "abdominals": {
+    "name": "abdominals",
+    "muscle_group": [
+      "recto abdominal",
+      "transverso abdominal",
+      "oblicuo interno",
+      "oblicuo externo"
+    ],
+    "functions": [
+      "flexión del tronco",
+      "estabilización del core",
+      "soporte postural"
+    ],
+    "importance": "Esencial para la fuerza del core, la postura y la prevención de lesiones en ejercicios compuestos.",
+    "ideal_frequency": "2–4 veces por semana",
+    "injury_prevention_and_stretching": "Incorpora planchas y evita flexión excesiva de la columna. Estira con postura de cobra o colgándote."
+  },
+  "adductors": {
+    "name": "adductors",
+    "muscle_group": [
+      "aductor mayor",
+      "aductor largo",
+      "aductor corto",
+      "grácil",
+      "pectíneo"
+    ],
+    "functions": ["aducción de cadera", "estabilización pélvica"],
+    "importance": "Ayuda al control de cadera, reduce el riesgo de desgarros inguinales y mejora el equilibrio.",
+    "ideal_frequency": "2–3 veces por semana",
+    "injury_prevention_and_stretching": "Calienta bien antes de entrenar piernas. Usa estiramiento mariposa o zancadas laterales."
+  },
+  "shoulders": {
+    "name": "shoulders",
+    "muscle_group": [
+      "deltoide anterior",
+      "deltoide medio",
+      "deltoide posterior"
+    ],
+    "functions": [
+      "abducción del hombro",
+      "flexión y extensión",
+      "rotación del brazo"
+    ],
+    "importance": "Clave en movimientos de empuje y tracción, estabilidad del hombro y buena postura.",
+    "ideal_frequency": "2–3 veces por semana",
+    "injury_prevention_and_stretching": "Entrena todos los deltoides de forma equilibrada. Usa estiramientos en marco de puerta y ejercicios de rotación."
+  },
+  "biceps": {
+    "name": "biceps",
+    "muscle_group": ["bíceps braquial", "braquial anterior", "braquiorradial"],
+    "functions": ["flexión del codo", "supinación del antebrazo"],
+    "importance": "Importante en tracciones y para estética del brazo.",
+    "ideal_frequency": "2–3 veces por semana",
+    "injury_prevention_and_stretching": "Evita sobreentrenamiento. Estira con brazo extendido en pared o colgado."
+  },
+  "calves": {
+    "name": "calves",
+    "muscle_group": ["gemelo", "sóleo"],
+    "functions": [
+      "flexión plantar del tobillo",
+      "estabilidad al caminar y correr"
+    ],
+    "importance": "Contribuyen al equilibrio, agilidad y potencia de despegue.",
+    "ideal_frequency": "2–5 veces por semana",
+    "injury_prevention_and_stretching": "Estira diariamente con pared o tabla inclinada. Usa elevaciones excéntricas."
+  },
+  "chest": {
+    "name": "chest",
+    "muscle_group": ["pectoral mayor", "pectoral menor"],
+    "functions": ["aducción horizontal", "flexión y extensión del hombro"],
+    "importance": "Principal grupo muscular en empujes del tren superior.",
+    "ideal_frequency": "1–3 veces por semana",
+    "injury_prevention_and_stretching": "Calienta hombros. Estira en marco de puerta o con foam roller."
+  },
+  "forearms": {
+    "name": "forearms",
+    "muscle_group": ["grupo flexor", "grupo extensor"],
+    "functions": ["flexión y extensión de muñeca", "fuerza de agarre"],
+    "importance": "Cruciales para el agarre, estabilidad de la muñeca y control al levantar peso.",
+    "ideal_frequency": "2–4 veces por semana",
+    "injury_prevention_and_stretching": "Estira muñecas regularmente. Alterna tipos de agarre para evitar sobrecarga."
+  },
+  "glutes": {
+    "name": "glutes",
+    "muscle_group": ["glúteo mayor", "glúteo medio", "glúteo menor"],
+    "functions": [
+      "extensión de cadera",
+      "abducción de cadera",
+      "estabilidad pélvica"
+    ],
+    "importance": "Vital para fuerza del tren inferior, postura y prevención de lesiones.",
+    "ideal_frequency": "2–4 veces por semana",
+    "injury_prevention_and_stretching": "Activa con puentes o clam shells. Estira con postura del palomo o estiramiento de cadera de pie."
+  },
+  "hamstrings": {
+    "name": "hamstrings",
+    "muscle_group": ["bíceps femoral", "semitendinoso", "semimembranoso"],
+    "functions": ["flexión de rodilla", "extensión de cadera"],
+    "importance": "Fundamentales en carreras, levantamientos y prevención de lesiones.",
+    "ideal_frequency": "2–3 veces por semana",
+    "injury_prevention_and_stretching": "Incluye trabajo excéntrico. Estira con tocado de puntas o estiramiento en el suelo."
+  },
+  "lats": {
+    "name": "lats",
+    "muscle_group": ["dorsal ancho"],
+    "functions": [
+      "aducción del hombro",
+      "extensión del hombro",
+      "rotación interna"
+    ],
+    "importance": "Músculo clave en jalones y postura del tren superior.",
+    "ideal_frequency": "2–3 veces por semana",
+    "injury_prevention_and_stretching": "Usa dominadas y remos. Estira con brazos por encima de la cabeza."
+  },
+  "lower back": {
+    "name": "lower back",
+    "muscle_group": ["erector de la columna"],
+    "functions": ["extensión espinal", "soporte postural"],
+    "importance": "Esencial para levantar peso de forma segura y proteger la columna.",
+    "ideal_frequency": "1–3 veces por semana",
+    "injury_prevention_and_stretching": "Forma correcta en peso muerto. Estira con postura de niño o gato-vaca."
+  },
+  "middle back": {
+    "name": "middle back",
+    "muscle_group": ["romboides", "trapecio medio", "redondo mayor"],
+    "functions": ["retracción escapular", "control postural"],
+    "importance": "Importante para fuerza en remos y mantener buena postura.",
+    "ideal_frequency": "2–3 veces por semana",
+    "injury_prevention_and_stretching": "Evita encorvarte. Haz face pulls y estiramientos de columna torácica."
+  },
+  "neck": {
+    "name": "neck",
+    "muscle_group": [
+      "esternocleidomastoideo",
+      "escalenos",
+      "elevador de la escápula"
+    ],
+    "functions": ["flexión y rotación de cabeza", "alineación postural"],
+    "importance": "Soporte de la cabeza y equilibrio. Relevante en deportes de contacto.",
+    "ideal_frequency": "1–2 veces por semana",
+    "injury_prevention_and_stretching": "Estira lateralmente con suavidad. Prioriza movilidad sobre carga."
+  },
+  "quadriceps": {
+    "name": "quadriceps",
+    "muscle_group": [
+      "recto femoral",
+      "vasto lateral",
+      "vasto medial",
+      "vasto intermedio"
+    ],
+    "functions": ["extensión de rodilla", "flexión de cadera"],
+    "importance": "Motores principales en sentadillas y saltos.",
+    "ideal_frequency": "2–3 veces por semana",
+    "injury_prevention_and_stretching": "Estira después del entrenamiento. Usa estiramientos de pie o acostado de cuádriceps."
+  },
+  "traps": {
+    "name": "traps",
+    "muscle_group": [
+      "trapecio superior",
+      "trapecio medio",
+      "trapecio inferior"
+    ],
+    "functions": [
+      "elevación y retracción escapular",
+      "estabilización cervical"
+    ],
+    "importance": "Apoya la postura, controla el cuello y potencia la parte superior.",
+    "ideal_frequency": "2–3 veces por semana",
+    "injury_prevention_and_stretching": "Evita encogimientos excesivos. Estira cuello y hombros regularmente."
+  },
+  "triceps": {
+    "name": "triceps",
+    "muscle_group": ["cabeza larga", "cabeza lateral", "cabeza medial"],
+    "functions": ["extensión del codo"],
+    "importance": "Principal músculo empujador del brazo, esencial en press.",
+    "ideal_frequency": "2–3 veces por semana",
+    "injury_prevention_and_stretching": "Calienta los codos. Estira con brazo por encima de la cabeza o bandas."
+  }
+}

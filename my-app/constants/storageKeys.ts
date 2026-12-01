@@ -1,0 +1,30 @@
+export const STORAGE_KEYS = {
+  fitnessRoutines: "@fitness_routines",
+  savedCardioWorkouts: "@saved_cardio_workouts",
+  workoutHistory: "@workout_history",
+  cardioWorkoutHistory: "@cardio_workout_history",
+  weightHistory: "@weight_history",
+  userLanguage: "@user_language",
+  workoutTotalTime: "@workout_total_time",
+  workoutStartTime: "@workout_start_time",
+  workoutStarted: "@workout_started",
+  workoutIsPaused: "@workout_is_paused",
+  workoutCurrentTimer: "@workout_current_timer",
+  workoutBackgroundStart: "@workout_background_start",
+  cardioWorkoutStartTime: "@cardio_workout_start_time",
+  cardioWorkoutStarted: "@cardio_workout_started",
+  cardioWorkoutIsPaused: "@cardio_workout_is_paused",
+  activeStrengthWorkoutTimer: "@active_strength_workout_timer",
+  activeCardioWorkoutTimer: "@active_cardio_workout_timer",
+  unlockedMedals: "@unlocked_medals",
+  measurementSystem: "@measurement_system",
+  themeMode: "@theme_mode",
+  profilePhotoUri: "@profile_photo_uri",
+  onboardingCompleted: "@onboarding_completed",
+  downloadedImages: "downloadedImages",
+  profileData: "profileData",
+  routineNotifications: "routine_notifications",
+} as const;
+
+export const routineNotificationConfigKey = (routineName: string) =>
+  `routine_notification_config_${routineName}`;

@@ -1,0 +1,157 @@
+{
+  "abdominals": {
+    "name": "abdominals",
+    "muscle_group": [
+      "rectus abdominis",
+      "transverse abdominis",
+      "internal obliques",
+      "external obliques"
+    ],
+    "functions": ["trunk flexion", "core stabilization", "postural support"],
+    "importance": "Essential for core strength, posture, and injury prevention during compound lifts.",
+    "ideal_frequency": "2–4 times per week",
+    "injury_prevention_and_stretching": "Incorporate planks and avoid excessive spinal flexion. Stretch with cobra pose or hanging extensions."
+  },
+  "adductors": {
+    "name": "adductors",
+    "muscle_group": [
+      "adductor magnus",
+      "adductor longus",
+      "adductor brevis",
+      "gracilis",
+      "pectineus"
+    ],
+    "functions": ["hip adduction", "pelvic stabilization"],
+    "importance": "Supports hip control, reduces risk of groin strains, and improves balance.",
+    "ideal_frequency": "2–3 times per week",
+    "injury_prevention_and_stretching": "Warm up thoroughly before lower body workouts. Use butterfly stretch or side lunges."
+  },
+  "shoulders": {
+    "name": "shoulders",
+    "muscle_group": ["anterior deltoid", "medial deltoid", "posterior deltoid"],
+    "functions": [
+      "shoulder abduction",
+      "flexion and extension",
+      "arm rotation"
+    ],
+    "importance": "Key for pressing and pulling strength, shoulder stability, and posture.",
+    "ideal_frequency": "2–3 times per week",
+    "injury_prevention_and_stretching": "Strengthen all deltoid heads evenly. Use doorway stretch and internal/external rotation mobility drills."
+  },
+  "biceps": {
+    "name": "biceps",
+    "muscle_group": ["biceps brachii", "brachialis", "brachioradialis"],
+    "functions": ["elbow flexion", "forearm supination"],
+    "importance": "Important for pulling movements and arm aesthetics.",
+    "ideal_frequency": "2–3 times per week",
+    "injury_prevention_and_stretching": "Avoid overtraining curls. Stretch using wall bicep stretches or straight-arm hangs."
+  },
+  "calves": {
+    "name": "calves",
+    "muscle_group": ["gastrocnemius", "soleus"],
+    "functions": [
+      "ankle plantar flexion",
+      "stability during walking and running"
+    ],
+    "importance": "Supports balance, agility, and push-off strength.",
+    "ideal_frequency": "2–5 times per week",
+    "injury_prevention_and_stretching": "Stretch daily with wall or slant board stretches. Include eccentric calf raises."
+  },
+  "chest": {
+    "name": "chest",
+    "muscle_group": ["pectoralis major", "pectoralis minor"],
+    "functions": ["horizontal adduction", "shoulder flexion and extension"],
+    "importance": "Primary pushing muscle group for upper body strength.",
+    "ideal_frequency": "1–3 times per week",
+    "injury_prevention_and_stretching": "Warm up shoulders. Stretch chest with doorway or foam roller stretches."
+  },
+  "forearms": {
+    "name": "forearms",
+    "muscle_group": ["flexor group", "extensor group"],
+    "functions": ["wrist flexion and extension", "grip strength"],
+    "importance": "Crucial for grip, wrist stability, and lifting control.",
+    "ideal_frequency": "2–4 times per week",
+    "injury_prevention_and_stretching": "Stretch wrists regularly. Avoid overuse by alternating grip positions."
+  },
+  "glutes": {
+    "name": "glutes",
+    "muscle_group": ["gluteus maximus", "gluteus medius", "gluteus minimus"],
+    "functions": ["hip extension", "hip abduction", "pelvic stability"],
+    "importance": "Vital for lower body power, posture, and injury prevention.",
+    "ideal_frequency": "2–4 times per week",
+    "injury_prevention_and_stretching": "Activate with bridges and clamshells. Stretch with pigeon pose or standing hip stretch."
+  },
+  "hamstrings": {
+    "name": "hamstrings",
+    "muscle_group": ["biceps femoris", "semitendinosus", "semimembranosus"],
+    "functions": ["knee flexion", "hip extension"],
+    "importance": "Supports running, lifting, and injury prevention during sports.",
+    "ideal_frequency": "2–3 times per week",
+    "injury_prevention_and_stretching": "Focus on eccentric training. Stretch with standing toe touches or lying hamstring stretch."
+  },
+  "lats": {
+    "name": "lats",
+    "muscle_group": ["latissimus dorsi"],
+    "functions": [
+      "shoulder adduction",
+      "shoulder extension",
+      "internal rotation"
+    ],
+    "importance": "Major pulling muscle, aids in posture and upper body strength.",
+    "ideal_frequency": "2–3 times per week",
+    "injury_prevention_and_stretching": "Incorporate pull-ups and rows. Stretch with overhead lat stretches."
+  },
+  "lower back": {
+    "name": "lower back",
+    "muscle_group": ["erector spinae"],
+    "functions": ["spinal extension", "postural support"],
+    "importance": "Core to safe lifting and spinal integrity.",
+    "ideal_frequency": "1–3 times per week",
+    "injury_prevention_and_stretching": "Use proper form on deadlifts. Stretch with child’s pose or cat-cow."
+  },
+  "middle back": {
+    "name": "middle back",
+    "muscle_group": ["rhomboids", "trapezius (middle fibers)", "teres major"],
+    "functions": ["scapular retraction", "postural control"],
+    "importance": "Crucial for rowing strength and upper back posture.",
+    "ideal_frequency": "2–3 times per week",
+    "injury_prevention_and_stretching": "Avoid rounding shoulders. Include face pulls and band pull-aparts. Stretch with hugs or thoracic extensions."
+  },
+  "neck": {
+    "name": "neck",
+    "muscle_group": ["sternocleidomastoid", "scalenes", "levator scapulae"],
+    "functions": ["head flexion and rotation", "postural alignment"],
+    "importance": "Supports head control, balance, and neck stability.",
+    "ideal_frequency": "1–2 times per week",
+    "injury_prevention_and_stretching": "Stretch gently with side neck bends. Avoid overloading. Prioritize mobility over resistance."
+  },
+  "quadriceps": {
+    "name": "quadriceps",
+    "muscle_group": [
+      "rectus femoris",
+      "vastus lateralis",
+      "vastus medialis",
+      "vastus intermedius"
+    ],
+    "functions": ["knee extension", "hip flexion"],
+    "importance": "Primary drivers of leg extension and jumping power.",
+    "ideal_frequency": "2–3 times per week",
+    "injury_prevention_and_stretching": "Stretch after leg days. Use standing or side-lying quad stretches. Include eccentric squats."
+  },
+  "traps": {
+    "name": "traps",
+    "muscle_group": ["upper trapezius", "middle trapezius", "lower trapezius"],
+    "functions": ["scapular elevation and retraction", "neck stabilization"],
+    "importance": "Supports posture, head control, and upper body strength.",
+    "ideal_frequency": "2–3 times per week",
+    "injury_prevention_and_stretching": "Avoid excessive shrugging. Stretch neck and scapular area regularly."
+  },
+  "triceps": {
+    "name": "triceps",
+    "muscle_group": ["long head", "lateral head", "medial head"],
+    "functions": ["elbow extension"],
+    "importance": "Main pushing muscle of the arms, essential for pressing movements.",
+    "ideal_frequency": "2–3 times per week",
+    "injury_prevention_and_stretching": "Warm up elbows. Stretch with overhead triceps stretch or band extensions."
+  }
+}

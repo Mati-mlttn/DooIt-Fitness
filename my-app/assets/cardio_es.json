@@ -1,0 +1,525 @@
+[
+  {
+    "exerciseId": "a8VDgLw",
+    "name": "Bicicleta Estática",
+    "gifUrl": "https://static.exercisedb.dev/media/a8VDgLw.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["bicicleta estática"],
+    "primaryMuscles": ["cuádriceps", "isquiotibiales", "pantorrillas"],
+    "instructions": [
+      "Ajuste la altura y la posición del sillín de la bicicleta estática para garantizar una alineación adecuada",
+      "Coloque los pies en los pedales y fíjelos con las correas, si las hay",
+      "Empiece a pedalear a un ritmo cómodo, manteniendo la espalda recta y el tronco activo",
+      "Mantenga un ritmo constante y aumente el nivel de resistencia si lo desea",
+      "Continúe pedaleando durante el tiempo que desee para su entrenamiento cardiovascular",
+      "Enfríe reduciendo gradualmente el ritmo y el nivel de resistencia",
+      "Estire los músculos de las piernas después del entrenamiento para evitar tensiones y favorecer la recuperación"
+    ]
+  },
+  {
+    "exerciseId": "y5p0H8a",
+    "name": "Cinta de Correr",
+    "gifUrl": "https://static.exercisedb.dev/media/y5p0H8a.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["cinta de correr"],
+    "primaryMuscles": ["cuádriceps", "isquiotibiales", "pantorrillas"],
+    "instructions": [
+      "Empieza de pie, con los pies separados a la anchura de las caderas",
+      "Contraiga los músculos abdominales y mantenga la parte superior del cuerpo relajada",
+      "Empiece a correr sin moverse del sitio, levantando las rodillas hacia el pecho y aterrizando suavemente sobre las puntas de los pies",
+      "Mantenga un ritmo constante y siga corriendo durante el tiempo o la distancia que desee",
+      "Recuerde respirar profundamente y mantener una buena postura durante todo el ejercicio"
+    ]
+  },
+  {
+    "exerciseId": "ZMB001",
+    "name": "Zumba",
+    "gifUrl": "",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": [
+      "cuádriceps",
+      "isquiotibiales",
+      "glúteos",
+      "pantorrillas",
+      "core"
+    ],
+    "instructions": [
+      "Paso 1: Colócate de pie con los pies separados al ancho de los hombros y las rodillas ligeramente flexionadas.",
+      "Paso 2: Comienza moviendo las caderas de lado a lado al ritmo de la música.",
+      "Paso 3: Agrega movimientos de brazos, balanceándolos de forma natural o levantándolos por encima de la cabeza.",
+      "Paso 4: Incorpora pequeños pasos hacia adelante, atrás y a los lados para aumentar la intensidad.",
+      "Paso 5: Activa tu core y mantén un ligero rebote en tus movimientos.",
+      "Paso 6: Mantén un ritmo constante, sincronizando tus movimientos con el compás de la música.",
+      "Paso 7: Continúa bailando durante la duración deseada, manteniendo energía y fluidez en los movimientos."
+    ]
+  },
+  {
+    "exerciseId": "dK9394r",
+    "name": "Burpee",
+    "gifUrl": "https://static.exercisedb.dev/media/dK9394r.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": [
+      "cuádriceps",
+      "isquiotibiales",
+      "pantorrillas",
+      "espalda",
+      "pecho"
+    ],
+    "instructions": [
+      "Comienza en posición de pie con los pies separados a la anchura de los hombros",
+      "Baja el cuerpo hasta quedar en cuclillas, doblando las rodillas y colocando las manos en el suelo delante de ti",
+      "Empuja con los pies hacia atrás hasta quedar en posición de flexión",
+      "Realiza una flexión, manteniendo el cuerpo en línea recta",
+      "Salta con los pies hacia atrás hasta la posición de sentadilla",
+      "Salta con fuerza, levantando los brazos por encima de la cabeza",
+      "Aterriza suavemente y vuelve inmediatamente a la posición de sentadilla para comenzar la siguiente repetición"
+    ]
+  },
+  {
+    "exerciseId": "e1e76I2",
+    "name": "Saltar la Cuerda",
+    "gifUrl": "https://static.exercisedb.dev/media/e1e76I2.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["Cuerda"],
+    "primaryMuscles": [
+      "pantorrillas",
+      "cuádriceps",
+      "isquiotibiales",
+      "glúteos"
+    ],
+    "instructions": [
+      "Sujete las asas de la cuerda de saltar con las manos, con las palmas hacia dentro",
+      "Póngase de pie con los pies separados a la anchura de los hombros y las rodillas ligeramente flexionadas",
+      "Balancea la cuerda por encima de la cabeza y salta por encima de ella cuando llegue a tus pies",
+      "Aterriza suavemente sobre las puntas de los pies y repite el salto cuando la cuerda vuelva a pasar por delante",
+      "Continúa saltando durante el tiempo deseado o el número de repeticiones deseado"
+    ]
+  },
+  {
+    "exerciseId": "H1PESYI",
+    "name": "Bicicleta Estacionaria",
+    "gifUrl": "https://static.exercisedb.dev/media/H1PESYI.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["bicicleta estacionaria"],
+    "primaryMuscles": ["cuádriceps", "isquiotibiales", "pantorrillas"],
+    "instructions": [
+      "Ajuste la altura y la posición del sillín para garantizar una alineación adecuada",
+      "Coloque los pies en los pedales y fíjelos con las correas, si las hay",
+      "Empiece a pedalear a un ritmo cómodo",
+      "Mantenga un ritmo constante y aumente la resistencia según desee",
+      "Active los músculos del tronco para mantener la estabilidad y una postura adecuada",
+      "Continúe pedaleando durante el tiempo que desee para su entrenamiento",
+      "Reduzca gradualmente la resistencia y disminuya la velocidad antes de detenerse por completo",
+      "Estire las piernas y haga ejercicios de enfriamiento después del entrenamiento"
+    ]
+  },
+  {
+    "exerciseId": "j9Q5crt",
+    "name": "Máquina de Escaleras",
+    "gifUrl": "https://static.exercisedb.dev/media/j9Q5crt.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["máquina de escaleras"],
+    "primaryMuscles": [
+      "cuádriceps",
+      "isquiotibiales",
+      "glúteos",
+      "pantorrillas"
+    ],
+    "instructions": [
+      "Ajuste la máquina escaladora a un nivel cómodo",
+      "Suba a la máquina y coloque las manos en los pasamanos para apoyarse",
+      "Empiece a caminar colocando un pie en un escalón y luego el otro, alternando entre las piernas",
+      "Mantenga una postura erguida y active los músculos del tronco",
+      "Continúe caminando durante el tiempo o la distancia deseados",
+      "Aumente gradualmente la intensidad o la velocidad a medida que se sienta más cómodo con el ejercicio",
+      "Recuerde enfriar y estirar después de completar el ejercicio"
+    ]
+  },
+  {
+    "exerciseId": "rjiM4L3",
+    "name": "Caminata en Cinta Inclinada",
+    "gifUrl": "https://static.exercisedb.dev/media/rjiM4L3.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["cinta de correr"],
+    "primaryMuscles": ["cuádriceps", "isquiotibiales", "pantorrillas"],
+    "instructions": [
+      "Ajuste el nivel de inclinación de la cinta de correr a la intensidad deseada",
+      "Colóquese en la cinta de correr con los pies separados a la anchura de los hombros",
+      "Empiece a caminar a un ritmo cómodo, asegurándose de mantener una postura correcta",
+      "Active los músculos del tronco y mantenga la espalda recta durante todo el ejercicio",
+      "Continúe caminando en la cinta inclinada durante el tiempo que desee para su entrenamiento cardiovascular",
+      "Reduzca gradualmente la inclinación y la velocidad de la cinta para enfriar antes de detenerse"
+    ]
+  },
+  {
+    "exerciseId": "rjtuP6X",
+    "name": "Caminata en Bicicleta Elíptica",
+    "gifUrl": "https://static.exercisedb.dev/media/rjtuP6X.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["bicicleta elíptica"],
+    "primaryMuscles": [
+      "cuádriceps",
+      "isquiotibiales",
+      "glúteos",
+      "pantorrillas"
+    ],
+    "instructions": [
+      "Ajuste el nivel de resistencia y la inclinación de la máquina elíptica según sus preferencias",
+      "Suba a los pedales de la máquina y sujete las asas con suavidad",
+      "Comience empujando con los pies y tirando de las asas hacia su cuerpo",
+      "Continúe con este movimiento, alternando entre empujar y tirar, para simular un movimiento de caminar o correr",
+      "Mantenga un ritmo constante y mantenga el tronco activo durante todo el ejercicio",
+      "Continúe durante el tiempo que desee para su entrenamiento cardiovascular",
+      "Disminuya gradualmente la intensidad y la velocidad de la máquina antes de bajarse"
+    ]
+  },
+  {
+    "exerciseId": "RJgzwny",
+    "name": "Escalador",
+    "gifUrl": "https://static.exercisedb.dev/media/RJgzwny.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": ["core", "espalda", "tríceps"],
+    "instructions": [
+      "Comienza en posición de plancha alta, con las manos directamente debajo de los hombros y el cuerpo en línea recta",
+      "Activa el tronco y lleva la rodilla derecha hacia el pecho, luego cambia rápidamente y lleva la rodilla izquierda hacia el pecho",
+      "Continúa alternando las piernas con un movimiento de carrera, manteniendo las caderas bajas y el tronco activado",
+      "Mantén un ritmo constante y respira de forma uniforme durante todo el ejercicio",
+      "Repite el número de repeticiones deseado"
+    ]
+  },
+  {
+    "exerciseId": "ia6kIIl",
+    "name": "Flexiones de Rodilla Parciales",
+    "gifUrl": "https://static.exercisedb.dev/media/ia6kIIl.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": ["cuádriceps", "isquiotibiales", "glúteos"],
+    "instructions": [
+      "Ponte de pie con los pies separados a la anchura de los hombros",
+      "Dobla las rodillas y baja el cuerpo como si te sentaras en una silla",
+      "Mantén el pecho erguido y el peso sobre los talones",
+      "Haz una pausa breve en la posición más baja y luego empuja con los talones para volver a la posición inicial",
+      "Repite el ejercicio el número de veces que desees"
+    ]
+  },
+  {
+    "exerciseId": "0JtKWum",
+    "name": "Burpee con Mancuernas",
+    "gifUrl": "https://static.exercisedb.dev/media/0JtKWum.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["mancuernas"],
+    "primaryMuscles": [
+      "cuádriceps",
+      "isquiotibiales",
+      "pantorrillas",
+      "espalda",
+      "tríceps",
+      "core"
+    ],
+    "instructions": [
+      "Comienza de pie, con los pies separados a la anchura de los hombros y una mancuerna en cada mano",
+      "Baja el cuerpo hasta quedar en posición de sentadilla y coloca las mancuernas en el suelo delante de ti",
+      "Empuja con los pies hacia atrás hasta quedar en posición de flexión, manteniendo el cuerpo en línea recta",
+      "Realiza una flexión, doblando los codos y bajando el pecho hacia el suelo",
+      "Salta con los pies hacia atrás, hacia las manos, aterrizando en posición de sentadilla",
+      "Levántate de forma explosiva, levantando las mancuernas del suelo y llevándolas a los hombros",
+      "Empuja las mancuernas por encima de la cabeza, extendiendo completamente los brazos",
+      "Baja las mancuernas de nuevo a los hombros y repite toda la secuencia el número de veces que desees"
+    ]
+  },
+  {
+    "exerciseId": "f9lVSSI",
+    "name": "Saltos Abiertos",
+    "gifUrl": "https://static.exercisedb.dev/media/f9lVSSI.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": ["cuádriceps", "isquiotibiales", "pantorrillas"],
+    "instructions": [
+      "Ponte de pie con los pies separados a la anchura de los hombros",
+      "Dobla las rodillas y baja el cuerpo hasta quedar en posición de sentadilla",
+      "Salta con fuerza hacia arriba, extendiendo las piernas y los brazos",
+      "Mientras estás en el aire, separa las piernas y extiende los brazos hacia los lados",
+      "Aterriza suavemente con los pies separados a la anchura de los hombros, doblando las rodillas para absorber el impacto",
+      "Repite el ejercicio el número de veces que desees"
+    ]
+  },
+  {
+    "exerciseId": "6FMU51h",
+    "name": "Salto en Semi-sentadilla",
+    "gifUrl": "https://static.exercisedb.dev/media/6FMU51h.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": ["cuádriceps", "isquiotibiales", "pantorrillas"],
+    "instructions": [
+      "Ponte de pie con los pies separados a la anchura de los hombros",
+      "Flexiona las rodillas y baja el cuerpo hasta quedar en posición de sentadilla",
+      "Salta con fuerza, extendiendo las caderas y las rodillas mientras balanceas los brazos para ganar impulso",
+      "Aterriza suavemente sobre las puntas de los pies y pasa inmediatamente a la siguiente repetición",
+      "Repite el ejercicio el número de veces que desees"
+    ]
+  },
+  {
+    "exerciseId": "ealLwvX",
+    "name": "Elevación de Rodillas contra la Pared",
+    "gifUrl": "https://static.exercisedb.dev/media/ealLwvX.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": [
+      "cuádriceps",
+      "isquiotibiales",
+      "glúteos",
+      "pantorrillas"
+    ],
+    "instructions": [
+      "Ponte de pie frente a una pared con los pies separados a la anchura de las caderas",
+      "Apóyate con las manos en la pared",
+      "Activa el tronco y levanta la rodilla derecha hacia el pecho, manteniendo el pie izquierdo en el suelo",
+      "Cambia rápidamente de pierna, llevando la rodilla izquierda hacia el pecho y bajando el pie derecho",
+      "Continúa alternando las piernas con un movimiento de carrera, llevando las rodillas lo más alto posible",
+      "Mantén un ritmo rápido y la parte superior del cuerpo estable durante todo el ejercicio",
+      "Repite durante el tiempo deseado o el número de repeticiones deseado"
+    ]
+  },
+  {
+    "exerciseId": "HtfCpfi",
+    "name": "Saltos de Estrella",
+    "gifUrl": "https://static.exercisedb.dev/media/HtfCpfi.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": ["cuádriceps", "isquiotibiales", "pantorrillas"],
+    "instructions": [
+      "Ponte de pie con los pies separados a la anchura de los hombros y los brazos a los lados",
+      "Flexiona ligeramente las rodillas y salta con fuerza",
+      "Mientras saltas, separa las piernas y extiende los brazos hacia los lados, formando una estrella con el cuerpo",
+      "Aterriza suavemente sobre las puntas de los pies con las rodillas ligeramente flexionadas",
+      "Repite el ejercicio el número de veces que desees"
+    ]
+  },
+  {
+    "exerciseId": "J9zIWig",
+    "name": "Zancadas con Rodillas Altas",
+    "gifUrl": "https://static.exercisedb.dev/media/J9zIWig.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": [
+      "cuádriceps",
+      "isquiotibiales",
+      "glúteos",
+      "pantorrillas"
+    ],
+    "instructions": [
+      "Ponte de pie con los pies separados a la anchura de las caderas",
+      "Levanta la rodilla derecha hacia el pecho lo más alto que puedas mientras mantienes el equilibrio sobre la pierna izquierda",
+      "Da un paso adelante con el pie derecho y baja el cuerpo hasta quedar en posición de zancada, doblando ambas rodillas hasta formar un ángulo de 90 grados",
+      "Impúlsate con el pie derecho y lleva la rodilla izquierda hacia el pecho",
+      "Da un paso adelante con el pie izquierdo y baja el cuerpo hasta quedar en posición de zancada",
+      "Continúa alternando las piernas y dando zancadas hacia adelante, manteniendo el tronco activo y un ritmo constante",
+      "Repite el ejercicio el número de veces que desees"
+    ]
+  },
+  {
+    "exerciseId": "oLrKqDH",
+    "name": "Correr",
+    "gifUrl": "https://static.exercisedb.dev/media/oLrKqDH.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": ["cuádriceps", "isquiotibiales", "pantorrillas"],
+    "instructions": [
+      "Empieza de pie, con los pies separados a la anchura de las caderas",
+      "Contraiga los músculos abdominales y mantenga la parte superior del cuerpo relajada",
+      "Empiece a correr sin moverse del sitio, levantando las rodillas hacia el pecho y aterrizando suavemente sobre las puntas de los pies",
+      "Mantenga un ritmo constante y siga corriendo durante el tiempo o la distancia que desee",
+      "Recuerde respirar profundamente y mantener una buena postura durante todo el ejercicio"
+    ]
+  },
+  {
+    "exerciseId": "CcWEoWV",
+    "name": "Trote",
+    "gifUrl": "https://static.exercisedb.dev/media/CcWEoWV.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": ["cuádriceps", "isquiotibiales", "pantorrillas"],
+    "instructions": [
+      "Busca un espacio abierto o una cinta de correr para realizar el ejercicio",
+      "Ponte de pie con los pies separados a la anchura de las caderas",
+      "Empieza a correr sin moverte del sitio, levantando bien las rodillas y moviendo los brazos",
+      "Después de unos segundos, empieza a dar pasos cortos hacia delante, manteniendo un ritmo rápido",
+      "Sigue corriendo con pasos cortos durante el tiempo o la distancia que quieras"
+    ]
+  },
+  {
+    "exerciseId": "PrQbjvB",
+    "name": "Flexión con Carrera",
+    "gifUrl": "https://static.exercisedb.dev/media/PrQbjvB.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": ["cuádriceps", "isquiotibiales", "pantorrillas"],
+    "instructions": [
+      "Comienza en posición de flexión, con las manos separadas a la anchura de los hombros y el cuerpo en línea recta",
+      "Baja el pecho hacia el suelo doblando los codos y manteniendo el cuerpo recto",
+      "Empuja con las manos para extender los brazos y volver a la posición inicial",
+      "Lleva rápidamente una rodilla hacia el pecho y, a continuación, cambia rápidamente y lleva la otra rodilla hacia el pecho",
+      "Continúa alternando las rodillas lo más rápido que puedas, manteniendo una buena postura",
+      "Continúa durante el tiempo deseado o el número de repeticiones deseado"
+    ]
+  },
+  {
+    "exerciseId": "zfNHMN9",
+    "name": "Saltos de Patinador",
+    "gifUrl": "https://static.exercisedb.dev/media/zfNHMN9.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": [
+      "cuádriceps",
+      "isquiotibiales",
+      "glúteos",
+      "pantorrillas"
+    ],
+    "instructions": [
+      "Ponte de pie con los pies separados a la anchura de los hombros",
+      "Flexiona ligeramente las rodillas y salta hacia la derecha, aterrizando con el pie derecho",
+      "Al aterrizar, balancea la pierna izquierda detrás de la derecha y toca el suelo con los dedos del pie izquierdo",
+      "Salta inmediatamente hacia la izquierda, aterrizando sobre el pie izquierdo",
+      "Al aterrizar, balancea la pierna derecha detrás de la izquierda y toca el suelo con los dedos del pie derecho",
+      "Continúa alternando los lados, saltando y tocando el suelo con cada pierna",
+      "Repite el ejercicio el número de veces que desees"
+    ]
+  },
+  {
+    "exerciseId": "mr7pkqP",
+    "name": "Jack Burpee",
+    "gifUrl": "https://static.exercisedb.dev/media/mr7pkqP.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": [
+      "cuádriceps",
+      "isquiotibiales",
+      "pantorrillas",
+      "espalda",
+      "tríceps",
+      "core"
+    ],
+    "instructions": [
+      "Comienza en posición de pie con los pies separados a la anchura de los hombros",
+      "Baja el cuerpo hasta quedar en cuclillas, colocando las manos en el suelo delante de ti",
+      "Da una patada hacia atrás con los pies y aterriza en posición de flexión",
+      "Realiza una flexión, bajando el pecho hasta el suelo y luego empujando hacia arriba",
+      "Salta con los pies hacia delante y aterriza en posición de sentadilla",
+      "Salta con fuerza y levanta los brazos por encima de la cabeza",
+      "Aterriza suavemente y vuelve inmediatamente a la posición de sentadilla para comenzar la siguiente repetición"
+    ]
+  },
+  {
+    "exerciseId": "Eh2v5Iu",
+    "name": "Saltos de Tijera",
+    "gifUrl": "https://static.exercisedb.dev/media/Eh2v5Iu.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": ["cuádriceps", "isquiotibiales", "pantorrillas"],
+    "instructions": [
+      "Ponte de pie con los pies separados a la anchura de los hombros",
+      "Salta del suelo y cruza simultáneamente la pierna derecha por delante de la izquierda",
+      "Al aterrizar, cambia rápidamente de pierna, cruzando la pierna izquierda por delante de la derecha",
+      "Continúa alternando las piernas y saltando lo más rápido posible",
+      "Repite el ejercicio el número de veces que desees"
+    ]
+  },
+  {
+    "exerciseId": "0Yz8WdV",
+    "name": "Gateo",
+    "gifUrl": "https://static.exercisedb.dev/media/0Yz8WdV.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": ["core", "espalda", "tríceps"],
+    "instructions": [
+      "Empieza a cuatro patas, con las manos directamente debajo de los hombros y las rodillas directamente debajo de las caderas",
+      "Levanta ligeramente las rodillas del suelo, manteniendo la espalda recta y el tronco activo",
+      "Mueve la mano derecha y el pie izquierdo hacia delante simultáneamente, seguidos de la mano izquierda y el pie derecho",
+      "Continúa avanzando a gatas, alternando los movimientos de manos y pies",
+      "Mantén un ritmo constante y el tronco firme durante todo el ejercicio",
+      "Continúa durante la distancia o el tiempo deseados"
+    ]
+  },
+  {
+    "exerciseId": "km2Ljzj",
+    "name": "Carrera en Rueda",
+    "gifUrl": "https://static.exercisedb.dev/media/km2Ljzj.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": ["cuádriceps", "isquiotibiales", "pantorrillas"],
+    "instructions": [
+      "Comienza en posición de plancha con las manos sobre la rueda y el cuerpo recto",
+      "Activa el tronco y empieza a rodar la rueda hacia delante extendiendo los brazos",
+      "Continúa rodando hasta que el cuerpo esté completamente extendido y los brazos por encima de la cabeza",
+      "Invierte el movimiento tirando de la rueda hacia el cuerpo, utilizando el tronco y los brazos",
+      "Repite el movimiento el número de veces que desees"
+    ]
+  },
+  {
+    "exerciseId": "fNGumX0",
+    "name": "Paso de Ida y Vuelta",
+    "gifUrl": "https://static.exercisedb.dev/media/fNGumX0.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": [
+      "cuádriceps",
+      "isquiotibiales",
+      "glúteos",
+      "pantorrillas"
+    ],
+    "instructions": [
+      "Ponte de pie con los pies separados a la anchura de los hombros",
+      "Da un paso adelante con el pie derecho, flexionando la rodilla y bajando el cuerpo hasta quedar en posición de zancada",
+      "Impúlsate con el pie derecho y vuelve a la posición inicial",
+      "Repite el movimiento con el pie izquierdo, alternando las piernas en cada paso",
+      "Continúa dando pasos hacia delante y hacia atrás, manteniendo un ritmo constante",
+      "Repite durante el tiempo deseado o el número de repeticiones deseado"
+    ]
+  },
+  {
+    "exerciseId": "gTGciXz",
+    "name": "Gateo Alternado",
+    "gifUrl": "https://static.exercisedb.dev/media/gTGciXz.gif",
+    "targetMuscles": ["sistema cardiovascular"],
+    "bodyParts": ["cardio"],
+    "equipments": ["peso corporal"],
+    "primaryMuscles": ["core", "espalda", "tríceps"],
+    "instructions": [
+      "Empieza a cuatro patas, con las manos directamente debajo de los hombros y las rodillas directamente debajo de las caderas",
+      "Levanta ligeramente las rodillas del suelo, manteniendo la espalda recta y el tronco activo",
+      "Mueve la mano derecha y el pie izquierdo hacia delante simultáneamente, seguidos de la mano izquierda y el pie derecho",
+      "Continúa avanzando a gatas, alternando los movimientos de manos y pies",
+      "Mantén un ritmo constante y el tronco firme durante todo el ejercicio",
+      "Continúa durante la distancia o el tiempo deseados"
+    ]
+  }
+]
